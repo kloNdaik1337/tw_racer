@@ -18,7 +18,10 @@ Deshalb läuft sie auf jedem normalen Webhost (Strato, IONOS, All-Inkl, …).
 | `spenden.html`      | Spenden-Knopf und Bankverbindung                   |
 | `impressum.html`, `datenschutz.html` | Pflichtseiten (vom Träger auszufüllen) |
 | `css/style.css`     | Das komplette Aussehen. Ganz oben stehen die Farben. |
-| `img/`              | Bilder. Die jetzigen sind Platzhalter.             |
+| `img/`              | Bilder. `hero-platzhalter.jpg` (großes Startbild) durch ein echtes, dunkles Foto ersetzen. |
+| `img/original/`     | Eure Original-Logos und Produktfotos, unverändert. |
+| `fonts/`            | Schriften (Inter / Inter Tight, frei nutzbar, liegen lokal). |
+| `js/countdown.js`   | Der Countdown auf der Startseite. Das Zieldatum steht in `index.html` bei `data-ziel="..."`. |
 
 Alles, was in **[eckigen Klammern]** steht, und die gelben Kästen „Platzhalter“
 müssen noch durch echte Inhalte ersetzt werden.
@@ -54,7 +57,9 @@ Fotos vorher verkleinern (ca. 1600 px breit reicht), damit die Seite schnell lä
 
 ## Noch offen
 
-- Echte Texte, Fotos, Logo, Termine, Sponsoren
+- Echte Texte, Fotos (vor allem ein starkes Startbild), Termine, Sponsoren
+- Echten Instagram-Link eintragen (steht jetzt auf instagram.com)
+- Countdown-Datum auf das echte erste Event setzen
 - Kontaktformular verschicken lassen (hängt vom Webhost ab)
 - Spenden-Knopf mit Spendenkonto / PayPal / Spendenportal verbinden
 - Echten WhatsApp-Einladungslink und QR-Code einsetzen
@@ -64,5 +69,4 @@ Fotos vorher verkleinern (ca. 1600 px breit reicht), damit die Seite schnell lä
 ## Datenschutz-Hinweis
 
 Die Seite lädt bewusst nichts von fremden Servern (keine Google Fonts, kein Tracking).
-Schriften kommen vom Gerät des Besuchers. Eine eigene Schrift kann später als Datei
-mitgeliefert werden.
+Die Schriften liegen im Ordner `fonts/` und werden mit hochgeladen.
