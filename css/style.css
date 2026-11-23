@@ -94,16 +94,7 @@ p { margin: 0 0 1em; }
 }
 .kopf-innen { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: var(--kopf); }
 
-/* Logo auf einer Racing-Green-Fläche, die oben "angeschnitten" ist */
-.logo {
-  display: flex; align-items: center; text-decoration: none;
-  background: var(--gruen);
-  align-self: stretch;
-  padding: 14px 26px;
-  margin-left: calc(var(--rand) * -1);
-  padding-left: var(--rand);
-  border-bottom: 4px solid var(--gold);
-}
+.logo { display: flex; align-items: center; text-decoration: none; }
 .logo img { height: 52px; width: auto; }
 
 .nav > ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 26px; align-items: center; }
@@ -153,7 +144,6 @@ p { margin: 0 0 1em; }
   .untermenue a { font-size: 1.05rem; color: var(--salbei-hell); }
   .nav .insta { padding-top: 14px; }
   .menu-schalter:checked ~ .nav { display: block; }
-  .logo { padding: 12px 18px 12px var(--rand); }
   .logo img { height: 40px; }
 }
 
