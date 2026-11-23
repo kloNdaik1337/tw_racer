@@ -37,28 +37,99 @@
       <div class="container">
         <span class="eyebrow">Team-Kollektion</span>
         <h1>Shop</h1>
-        <p>Trikots und Merch in Grün und Gold. Ein Teil jedes Verkaufs geht an unsere sozialen Projekte.</p>
+        <p>Unsere Trikots in Grün und Gold, entworfen in Koblenz. Ein Teil jedes Verkaufs geht an unsere sozialen Projekte.</p>
       </div>
     </section>
     <section class="abschnitt">
       <div class="container">
-      <p class="platzhalter-hinweis"><b>Platzhalter:</b> Der richtige Online-Shop (Warenkorb, Bezahlung) kommt in einem nächsten Schritt. Bis dahin läuft eine Bestellung über eine Anfrage per Kontaktformular.</p>
-        <div class="raster raster-3">
-          <article class="karte">
-            <div class="karte-bild" style="background:var(--creme)"><img src="img/trikot.svg" alt="Team-Trikot"></div>
-            <div class="karte-text"><h3>Team-Trikot</h3><p class="preis">[89 €]</p><p>Kurzarm, British Racing Green mit Gold- und Cremestreifen.</p>
-              <a class="btn btn-gruen" href="kontakt.html?betreff=Bestellung">Anfragen</a></div>
+      <p class="platzhalter-hinweis"><b>Platzhalter:</b> Produktnamen und Preise sind Vorschläge. Der richtige Online-Shop (Warenkorb, Bezahlung) kommt in einem nächsten Schritt. Bis dahin bestellst du per Kontaktformular: einfach Modell, Variante und Größe in die Nachricht schreiben.</p>
+        <div class="raster raster-3 produkte">
+
+          <!-- Produkt 1: Langarmtrikot Rhein & Mosel -->
+          <article class="karte produkt">
+            <div class="produkt-bild" style="background:#eae1da">
+              <img src="img/shop/langarm-rhein-mosel.jpg" alt="Langarmtrikot Rhein &amp; Mosel in Grün mit goldenen Flusslinien" width="768" height="1024">
+            </div>
+            <div class="karte-text">
+              <span class="eyebrow">Langarm · Neu</span>
+              <h3>Langarmtrikot Rhein &amp; Mosel</h3>
+              <p class="preis">[119 €]</p>
+              <p>Goldene Linien wie Rhein und Mosel am Deutschen Eck, dazu feine Höhenlinien in Creme. Für kühle Morgenrunden und den Herbst.</p>
+              <fieldset class="auswahl">
+                <legend>Größe</legend>
+                <label><input type="radio" name="p1-groesse" value="S"><span>S</span></label>
+                <label><input type="radio" name="p1-groesse" value="M" checked><span>M</span></label>
+                <label><input type="radio" name="p1-groesse" value="L"><span>L</span></label>
+                <label><input type="radio" name="p1-groesse" value="XL"><span>XL</span></label>
+                <label><input type="radio" name="p1-groesse" value="XXL"><span>XXL</span></label>
+              </fieldset>
+              <a class="btn btn-gruen" href="kontakt.html#formular">Anfragen</a>
+            </div>
           </article>
-          <article class="karte">
-            <div class="karte-bild" style="background:var(--creme)"><img src="img/jacke.svg" alt="Windjacke"></div>
-            <div class="karte-text"><h3>Windjacke</h3><p class="preis">[79 €]</p><p>Leicht, packbar, für kühle Morgenrunden.</p>
-              <a class="btn btn-gruen" href="kontakt.html?betreff=Bestellung">Anfragen</a></div>
+
+          <!-- Produkt 2: Kurzarmtrikot Classic (4 Varianten) -->
+          <article class="karte produkt p-classic">
+            <div class="produkt-bild" style="background:#d8d5d4">
+              <img data-v="creme-schlicht" src="img/shop/kurzarm-creme-schlicht.jpg" alt="Kurzarmtrikot Classic, Schrift Creme, schlicht" width="599" height="556">
+              <img data-v="gold-schlicht" src="img/shop/kurzarm-gold-schlicht.jpg" alt="Kurzarmtrikot Classic, Schrift Gold, schlicht" width="599" height="556">
+              <img data-v="creme-kontur" src="img/shop/kurzarm-creme-kontur.jpg" alt="Kurzarmtrikot Classic, Schrift Creme, mit Höhenlinie" width="599" height="556">
+              <img data-v="gold-kontur" src="img/shop/kurzarm-gold-kontur.jpg" alt="Kurzarmtrikot Classic, Schrift Gold, mit Höhenlinie" width="599" height="556">
+            </div>
+            <div class="karte-text">
+              <span class="eyebrow">Kurzarm · 4 Varianten</span>
+              <h3>Kurzarmtrikot Classic</h3>
+              <p class="preis">[89 €]</p>
+              <p>Ruhig und elegant in British Racing Green, mit dezentem Schriftzug auf der Brust. Wahlweise mit feiner Höhenlinie.</p>
+              <fieldset class="auswahl">
+                <legend>Schriftzug</legend>
+                <label><input type="radio" name="p2-schrift" value="creme" checked><span>Creme</span></label>
+                <label><input type="radio" name="p2-schrift" value="gold"><span>Gold</span></label>
+              </fieldset>
+              <fieldset class="auswahl">
+                <legend>Design</legend>
+                <label><input type="radio" name="p2-design" value="schlicht" checked><span>Schlicht</span></label>
+                <label><input type="radio" name="p2-design" value="kontur"><span>Höhenlinie</span></label>
+              </fieldset>
+              <fieldset class="auswahl">
+                <legend>Größe</legend>
+                <label><input type="radio" name="p2-groesse" value="S"><span>S</span></label>
+                <label><input type="radio" name="p2-groesse" value="M" checked><span>M</span></label>
+                <label><input type="radio" name="p2-groesse" value="L"><span>L</span></label>
+                <label><input type="radio" name="p2-groesse" value="XL"><span>XL</span></label>
+                <label><input type="radio" name="p2-groesse" value="XXL"><span>XXL</span></label>
+              </fieldset>
+              <a class="btn btn-gruen" href="kontakt.html#formular">Anfragen</a>
+            </div>
           </article>
-          <article class="karte">
-            <div class="karte-bild" style="background:var(--creme)"><img src="img/muetze.svg" alt="Radmütze"></div>
-            <div class="karte-text"><h3>Radmütze</h3><p class="preis">[19 €]</p><p>Die klassische Cap unter dem Helm.</p>
-              <a class="btn btn-gruen" href="kontakt.html?betreff=Bestellung">Anfragen</a></div>
+
+          <!-- Produkt 3: Langarmtrikot Contour (2 Varianten) -->
+          <article class="karte produkt p-contour">
+            <div class="produkt-bild" style="background:#eee4dc">
+              <img data-v="gold" src="img/shop/langarm-contour-gold.jpg" alt="Langarmtrikot Contour mit goldenem Logo" width="360" height="360">
+              <img data-v="creme" src="img/shop/langarm-contour-creme.jpg" alt="Langarmtrikot Contour mit cremefarbenem Logo" width="360" height="360">
+            </div>
+            <div class="karte-text">
+              <span class="eyebrow">Langarm · 2 Varianten</span>
+              <h3>Langarmtrikot Contour</h3>
+              <p class="preis">[119 €]</p>
+              <p>Auffälliges Wellenmuster in Creme, großes Logo auf der Brust. Das Trikot für Events und Gruppenfotos.</p>
+              <fieldset class="auswahl">
+                <legend>Logo</legend>
+                <label><input type="radio" name="p3-logo" value="gold" checked><span>Gold mit Streifen</span></label>
+                <label><input type="radio" name="p3-logo" value="creme"><span>Creme</span></label>
+              </fieldset>
+              <fieldset class="auswahl">
+                <legend>Größe</legend>
+                <label><input type="radio" name="p3-groesse" value="S"><span>S</span></label>
+                <label><input type="radio" name="p3-groesse" value="M" checked><span>M</span></label>
+                <label><input type="radio" name="p3-groesse" value="L"><span>L</span></label>
+                <label><input type="radio" name="p3-groesse" value="XL"><span>XL</span></label>
+                <label><input type="radio" name="p3-groesse" value="XXL"><span>XXL</span></label>
+              </fieldset>
+              <a class="btn btn-gruen" href="kontakt.html#formular">Anfragen</a>
+            </div>
           </article>
+
         </div>
       </div>
     </section>
