@@ -1,0 +1,286 @@
+/* =========================================================
+   TW Racer – Stylesheet
+   Farben hier oben ändern, dann ändern sie sich überall.
+   ========================================================= */
+:root {
+  --gruen: #0B3D2E;        /* British Racing Green – Hauptfarbe */
+  --gruen-dunkel: #072a20;
+  --gold: #B79A5B;         /* Antique Brass – Akzent */
+  --gold-hell: #cdb47c;
+  --creme: #F4F1E6;        /* Flächen, helle Schrift */
+  --anthrazit: #1F2326;    /* Text */
+  --salbei: #8FA690;       /* optionaler Akzent */
+  --weiss: #ffffff;
+
+  --schrift: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --schrift-titel: "Oswald", "Bahnschrift", "DIN Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+
+  --breite: 1160px;
+  --radius: 6px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--schrift);
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--anthrazit);
+  background: var(--creme);
+}
+
+img, svg { max-width: 100%; display: block; }
+
+a { color: var(--gruen); }
+a:hover { color: var(--gold); }
+
+h1, h2, h3 {
+  font-family: var(--schrift-titel);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+  margin: 0 0 .5em;
+}
+h1 { font-size: clamp(2.4rem, 6vw, 4.6rem); }
+h2 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
+h3 { font-size: 1.35rem; }
+
+p { margin: 0 0 1em; }
+
+.container { width: min(100% - 32px, var(--breite)); margin-inline: auto; }
+
+.eyebrow {
+  display: inline-block;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: .8em;
+}
+
+/* Trikot-Streifen: Gold – Creme – Gold */
+.streifen {
+  height: 10px;
+  background: linear-gradient(to bottom,
+    var(--gold) 0 3px, var(--creme) 3px 7px, var(--gold) 7px 10px);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: .85em 1.6em;
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: .95rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background .2s, color .2s, border-color .2s;
+}
+.btn-gold { background: var(--gold); color: var(--gruen-dunkel); }
+.btn-gold:hover { background: var(--gold-hell); color: var(--gruen-dunkel); }
+.btn-rahmen { border-color: var(--creme); color: var(--creme); }
+.btn-rahmen:hover { background: var(--creme); color: var(--gruen); }
+.btn-gruen { background: var(--gruen); color: var(--creme); }
+.btn-gruen:hover { background: var(--gruen-dunkel); color: var(--gold-hell); }
+
+/* ---------- Kopfzeile / Navigation ---------- */
+.kopf {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--gruen);
+  color: var(--creme);
+}
+.kopf-innen {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; min-height: 72px;
+}
+.logo {
+  display: flex; align-items: center; gap: 12px;
+  color: var(--creme); text-decoration: none;
+  font-family: var(--schrift-titel); font-size: 1.5rem;
+  text-transform: uppercase; letter-spacing: .06em;
+}
+.logo:hover { color: var(--creme); }
+.logo img { width: 44px; height: 44px; }
+.logo span b { color: var(--gold); font-weight: 600; }
+
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; align-items: center; }
+.nav a {
+  display: block; padding: .5em .8em;
+  color: var(--creme); text-decoration: none;
+  font-size: .9rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  border-radius: var(--radius);
+}
+.nav a:hover, .nav a[aria-current="page"] { color: var(--gold); }
+.nav .btn { margin-left: 8px; padding: .55em 1.1em; color: var(--gruen-dunkel); }
+.nav .btn:hover { color: var(--gruen-dunkel); }
+
+/* Mobiles Menü ohne JavaScript (Checkbox-Trick) */
+.menu-schalter, .menu-knopf { display: none; }
+
+@media (max-width: 960px) {
+  .menu-knopf {
+    display: block; cursor: pointer; padding: 10px;
+    font-size: .85rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+    border: 2px solid var(--gold); border-radius: var(--radius); color: var(--gold);
+  }
+  .nav {
+    display: none;
+    position: absolute; left: 0; right: 0; top: 100%;
+    background: var(--gruen-dunkel);
+    padding: 12px 16px 20px;
+    border-bottom: 3px solid var(--gold);
+  }
+  .nav ul { flex-direction: column; align-items: stretch; }
+  .nav a { padding: .8em .4em; border-bottom: 1px solid rgba(244,241,230,.1); }
+  .nav .btn { margin: 12px 0 0; text-align: center; }
+  .menu-schalter:checked ~ .nav { display: block; }
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  background:
+    linear-gradient(100deg, rgba(7,42,32,.95) 0%, rgba(11,61,46,.75) 55%, rgba(11,61,46,.35) 100%),
+    url("../img/hero.svg") center/cover no-repeat;
+  color: var(--creme);
+  padding: clamp(80px, 14vw, 170px) 0 clamp(70px, 10vw, 130px);
+}
+.hero p.lead { font-size: 1.2rem; max-width: 560px; opacity: .92; }
+.hero .knoepfe { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.hero h1 span { color: var(--gold); }
+
+.seiten-kopf {
+  background: var(--gruen); color: var(--creme);
+  padding: 70px 0 56px;
+}
+.seiten-kopf p { max-width: 640px; opacity: .9; font-size: 1.1rem; }
+
+/* ---------- Abschnitte ---------- */
+.abschnitt { padding: clamp(56px, 8vw, 96px) 0; }
+.abschnitt.dunkel { background: var(--gruen); color: var(--creme); }
+.abschnitt.dunkel a:not(.btn) { color: var(--gold-hell); }
+.abschnitt.weiss { background: var(--weiss); }
+.abschnitt-kopf { max-width: 680px; margin-bottom: 40px; }
+
+.raster { display: grid; gap: 24px; }
+.raster-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: center; gap: 48px; }
+.raster-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.raster-4 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+
+/* Karten */
+.karte {
+  background: var(--weiss);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 1px 0 rgba(31,35,38,.06), 0 8px 24px rgba(31,35,38,.06);
+  display: flex; flex-direction: column;
+}
+.karte-bild { aspect-ratio: 16/10; background: var(--salbei); }
+.karte-bild img { width: 100%; height: 100%; object-fit: cover; }
+.karte-text { padding: 22px 22px 26px; flex: 1; }
+.karte-text p:last-child { margin-bottom: 0; }
+.abschnitt.dunkel .karte { background: var(--gruen-dunkel); box-shadow: none; border: 1px solid rgba(183,154,91,.3); }
+
+/* Zahlen-Leiste */
+.zahlen { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px; text-align: center; }
+.zahl b { display: block; font-family: var(--schrift-titel); font-size: 3rem; color: var(--gold); line-height: 1; }
+.zahl span { font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; }
+
+/* Termine */
+.termin {
+  display: grid; grid-template-columns: 90px 1fr auto; gap: 20px; align-items: center;
+  background: var(--weiss); padding: 18px 22px; border-radius: var(--radius);
+  border-left: 4px solid var(--gold);
+}
+.termin + .termin { margin-top: 12px; }
+.termin-tag { text-align: center; font-family: var(--schrift-titel); color: var(--gruen); text-transform: uppercase; line-height: 1.1; }
+.termin-tag b { display: block; font-size: 1.6rem; }
+.termin h3 { margin: 0 0 .2em; font-size: 1.15rem; }
+.termin p { margin: 0; font-size: .95rem; }
+.marke {
+  display: inline-block; padding: .25em .7em; border-radius: 99px;
+  background: var(--creme); color: var(--gruen); font-size: .75rem; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase; white-space: nowrap;
+}
+.marke.lauf { background: #e3ebe3; }
+@media (max-width: 600px) {
+  .termin { grid-template-columns: 64px 1fr; }
+  .termin .marke { grid-column: 2; justify-self: start; }
+}
+
+/* Sponsoren-Logos */
+.logo-leiste { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; }
+.logo-platz {
+  display: grid; place-items: center; min-height: 96px; padding: 16px;
+  border: 2px dashed rgba(11,61,46,.25); border-radius: var(--radius);
+  font-family: var(--schrift-titel); text-transform: uppercase; letter-spacing: .1em;
+  color: rgba(11,61,46,.55); text-align: center;
+}
+
+/* Spenden-Band */
+.spenden-band {
+  background: var(--gold); color: var(--gruen-dunkel);
+  padding: 56px 0;
+}
+.spenden-band .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; }
+.spenden-band h2 { margin: 0 0 .2em; }
+.spenden-band p { margin: 0; max-width: 620px; }
+
+/* WhatsApp-Box */
+.wa-box { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+.qr-platz {
+  width: 180px; height: 180px; flex: none;
+  background: var(--weiss); border-radius: var(--radius); padding: 12px;
+  display: grid; place-items: center;
+}
+
+/* Formulare */
+.formular { display: grid; gap: 16px; }
+.formular label { display: block; font-weight: 600; font-size: .9rem; margin-bottom: 6px; }
+.formular input, .formular textarea, .formular select {
+  width: 100%; padding: .8em 1em; font: inherit;
+  border: 1px solid rgba(31,35,38,.2); border-radius: var(--radius); background: var(--weiss);
+}
+.formular input:focus, .formular textarea:focus, .formular select:focus {
+  outline: 2px solid var(--gold); outline-offset: 1px; border-color: var(--gold);
+}
+.formular textarea { min-height: 150px; resize: vertical; }
+.formular .zeile { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.formular .check { display: flex; gap: 10px; align-items: flex-start; font-size: .9rem; font-weight: 400; }
+.formular .check input { width: auto; margin-top: .3em; }
+
+/* Hinweis für Platzhalter (später entfernen) */
+.platzhalter-hinweis {
+  background: #fff8e6; border: 1px dashed var(--gold); color: #6b5520;
+  padding: 12px 16px; border-radius: var(--radius); font-size: .9rem; margin: 0 0 24px;
+}
+
+/* Shop */
+.preis { font-family: var(--schrift-titel); font-size: 1.4rem; color: var(--gruen); margin: .2em 0 .8em; }
+
+/* Liste mit Häkchen */
+.haken { list-style: none; padding: 0; margin: 0 0 1.4em; }
+.haken li { padding-left: 1.8em; position: relative; margin-bottom: .5em; }
+.haken li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+
+/* ---------- Fußzeile ---------- */
+.fuss { background: var(--anthrazit); color: rgba(244,241,230,.8); padding: 56px 0 28px; font-size: .95rem; }
+.fuss a { color: rgba(244,241,230,.8); text-decoration: none; }
+.fuss a:hover { color: var(--gold); }
+.fuss h3 { color: var(--creme); font-size: 1rem; letter-spacing: .1em; }
+.fuss ul { list-style: none; padding: 0; margin: 0; }
+.fuss li { margin-bottom: .4em; }
+.fuss-raster { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 32px; }
+@media (max-width: 760px) { .fuss-raster { grid-template-columns: 1fr 1fr; } }
+.fuss-unten {
+  border-top: 1px solid rgba(244,241,230,.12); margin-top: 40px; padding-top: 20px;
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: .85rem;
+}

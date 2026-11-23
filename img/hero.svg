@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="himmel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c5a45"/><stop offset="1" stop-color="#8FA690"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#himmel)"/>
+  <circle cx="1220" cy="330" r="120" fill="#B79A5B" opacity=".85"/>
+  <path d="M0 560 C 300 430, 520 520, 800 450 S 1300 380, 1600 470 L1600 900 L0 900Z" fill="#2f6b55"/>
+  <path d="M0 650 C 350 560, 700 660, 1000 590 S 1450 560, 1600 610 L1600 900 L0 900Z" fill="#164a39"/>
+  <path d="M0 760 C 400 700, 800 760, 1600 700 L1600 900 L0 900Z" fill="#0B3D2E"/>
+  <path d="M520 900 C 760 800, 980 760, 1600 720" stroke="#F4F1E6" stroke-width="6" stroke-dasharray="40 30" fill="none" opacity=".6"/>
+  <!-- stilisierter Radfahrer -->
+  <g transform="translate(1040 560)" stroke="#1F2326" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="90" r="62"/><circle cx="200" cy="90" r="62"/>
+    <path d="M0 90 L70 0 L170 0 L200 90 M70 0 L110 90 L170 0 M110 90 L0 90"/>
+    <path d="M60 -12 L95 -12 M170 0 L160 -30 L185 -32"/>
+    <path d="M85 -18 L140 -90 L185 -55" stroke="#0B3D2E" stroke-width="22"/>
+    <path d="M140 -90 L120 -10 L110 60" stroke="#0B3D2E" stroke-width="18"/>
+    <circle cx="160" cy="-115" r="22" fill="#B79A5B" stroke="none"/>
+  </g>
+</svg>

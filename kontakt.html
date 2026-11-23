@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – TW Racer</title>
+  <meta name="description" content="Kontakt zu TW Racer: Formular, E-Mail und WhatsApp-Gruppe.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Kopfzeile (auf jeder Seite gleich) ===== -->
+  <header class="kopf">
+    <div class="container kopf-innen">
+      <a class="logo" href="index.html"><img src="img/logo.svg" alt=""><span>TW <b>Racer</b></span></a>
+      <input type="checkbox" id="menu" class="menu-schalter">
+      <label for="menu" class="menu-knopf">Menü</label>
+      <nav class="nav" aria-label="Hauptmenü">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="termine.html">Termine</a></li>
+          <li><a href="projekte.html">Projekte</a></li>
+          <li><a href="sponsoren.html">Sponsoren</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+          <li><a class="btn btn-gold" href="spenden.html">Spenden</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="streifen"></div>
+
+  <main>
+    <section class="seiten-kopf">
+      <div class="container">
+        <span class="eyebrow">Kontakt</span>
+        <h1>Schreib uns</h1>
+        <p>Fragen zum Mitfahren, zum Sponsoring oder zum Shop? Wir melden uns so schnell wie möglich.</p>
+      </div>
+    </section>
+    <section class="abschnitt">
+      <div class="container raster raster-2" style="align-items:start">
+        <div>
+          <h2>Kontaktformular</h2>
+      <p class="platzhalter-hinweis"><b>Platzhalter:</b> Das Formular verschickt noch nichts. Sobald klar ist, bei welchem Webhoster die Seite liegt, binden wir den Versand an.</p>
+          <form class="formular" action="#" method="post">
+            <div class="zeile">
+              <div><label for="name">Name</label><input id="name" name="name" required autocomplete="name"></div>
+              <div><label for="email">E-Mail</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+            </div>
+            <div>
+              <label for="thema">Worum geht es?</label>
+              <select id="thema" name="thema">
+                <option>Mitfahren / Mitlaufen</option>
+                <option>Sponsoring</option>
+                <option>Shop / Bestellung</option>
+                <option>Spenden</option>
+                <option>Sonstiges</option>
+              </select>
+            </div>
+            <div><label for="nachricht">Nachricht</label><textarea id="nachricht" name="nachricht" required></textarea></div>
+            <label class="check"><input type="checkbox" required> <span>Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage gespeichert werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
+            <div><button class="btn btn-gruen" type="submit">Nachricht senden</button></div>
+          </form>
+        </div>
+        <div>
+          <div class="abschnitt dunkel" id="whatsapp" style="padding:32px;border-radius:6px">
+            <span class="eyebrow">Immer up to date</span>
+            <h2>WhatsApp-Gruppe</h2>
+            <div class="wa-box">
+              <div class="qr-platz"><img src="img/qr-platzhalter.svg" alt="QR-Code zur WhatsApp-Gruppe"></div>
+              <div style="flex:1;min-width:200px">
+                <p>QR-Code mit dem Handy scannen oder auf den Knopf tippen. In der Gruppe kündigen wir alle Ausfahrten und Lauftreffs an.</p>
+                <a class="btn btn-gold" href="https://chat.whatsapp.com/EINLADUNGSLINK" target="_blank" rel="noopener">WhatsApp öffnen</a>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:32px">
+            <h3>Direkt erreichen</h3>
+            <p>E-Mail: <a href="mailto:info@example.de">info@example.de</a><br>
+            [Adresse des Trägers]<br>[PLZ Ort]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Fußzeile (auf jeder Seite gleich) ===== -->
+  <div class="streifen"></div>
+  <footer class="fuss">
+    <div class="container">
+      <div class="fuss-raster">
+        <div>
+          <a class="logo" href="index.html"><img src="img/logo.svg" alt=""><span>TW <b>Racer</b></span></a>
+          <p style="margin-top:14px;max-width:340px">Das Radteam von [Name des Trägers]. Gemeinsam fahren, laufen und Gutes bewegen.</p>
+        </div>
+        <div>
+          <h3>Team</h3>
+          <ul>
+            <li><a href="ueber-uns.html">Über uns</a></li>
+            <li><a href="termine.html">Termine</a></li>
+            <li><a href="projekte.html">Projekte</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Mitmachen</h3>
+          <ul>
+            <li><a href="sponsoren.html">Sponsor werden</a></li>
+            <li><a href="spenden.html">Spenden</a></li>
+            <li><a href="shop.html">Shop</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kontakt</h3>
+          <ul>
+            <li><a href="kontakt.html">Kontaktformular</a></li>
+            <li><a href="kontakt.html#whatsapp">WhatsApp-Gruppe</a></li>
+            <li><a href="mailto:info@example.de">info@example.de</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fuss-unten">
+        <span>© 2026 TW Racer</span>
+        <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

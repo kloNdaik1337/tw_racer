@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="QR-Code Platzhalter">
+  <rect width="160" height="160" fill="#fff"/>
+  <g fill="#0B3D2E">
+    <rect x="8" y="8" width="40" height="40"/><rect x="112" y="8" width="40" height="40"/><rect x="8" y="112" width="40" height="40"/>
+  </g>
+  <g fill="#fff"><rect x="15" y="15" width="26" height="26"/><rect x="119" y="15" width="26" height="26"/><rect x="15" y="119" width="26" height="26"/></g>
+  <g fill="#0B3D2E"><rect x="21" y="21" width="14" height="14"/><rect x="125" y="21" width="14" height="14"/><rect x="21" y="125" width="14" height="14"/></g>
+  <text x="80" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#B79A5B">QR-CODE</text>
+  <text x="80" y="94" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#1F2326">folgt</text>
+</svg>
