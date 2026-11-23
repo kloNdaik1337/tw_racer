@@ -108,8 +108,9 @@ p { margin: 0 0 1em; }
   text-transform: uppercase; letter-spacing: .06em;
 }
 .logo:hover { color: var(--creme); }
-.logo img { width: 44px; height: 44px; }
-.logo span b { color: var(--gold); font-weight: 600; }
+.logo img { height: 54px; width: auto; }
+.fuss .logo img { height: 60px; }
+@media (max-width: 960px) { .kopf .logo img { height: 38px; } }
 
 .nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; align-items: center; }
 .nav a {
