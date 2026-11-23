@@ -18,7 +18,7 @@ Deshalb läuft sie auf jedem normalen Webhost (Strato, IONOS, All-Inkl, …).
 | `spenden.html`      | Spenden-Knopf und Bankverbindung                   |
 | `impressum.html`, `datenschutz.html` | Pflichtseiten (vom Träger auszufüllen) |
 | `css/style.css`     | Das komplette Aussehen. Ganz oben stehen die Farben. |
-| `img/`              | Bilder. `hero-platzhalter.jpg` (großes Startbild) durch ein echtes, dunkles Foto ersetzen. |
+| `img/`              | Bilder. `hero-hintergrund.jpg` ist das große Startbild, `rauschen.png` das Bildrauschen darüber. |
 | `img/original/`     | Eure Original-Logos und Produktfotos, unverändert. |
 | `fonts/`            | Schriften (Inter / Inter Tight, frei nutzbar, liegen lokal). |
 | `js/countdown.js`   | Der Countdown auf der Startseite. Das Zieldatum steht in `index.html` bei `data-ziel="..."`. |
