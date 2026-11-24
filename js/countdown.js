@@ -4,7 +4,7 @@
    Ohne JavaScript bleibt einfach das erste Event aus dem HTML stehen. */
 var EVENTS = [
   { name: 'Ötztaler – Sölden',     datum: '31.08.2027', ziel: '2027-08-31T00:00:00+02:00' },
-  { name: 'Rad Race One-Twenty',   datum: '[13.06.2027]', ziel: '2027-06-13T00:00:00+02:00' } /* Platzhalter-Datum */
+  { name: 'Rad Race One-Twenty',   datum: '13.06.2027', ziel: '2027-06-13T00:00:00+02:00' } /* PLATZHALTER: echtes Datum eintragen */
 ];
 var WECHSEL_MS = 3000;
 

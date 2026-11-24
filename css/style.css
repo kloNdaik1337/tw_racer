@@ -179,7 +179,7 @@ p { margin: 0 0 1em; }
 .countdown p span { color: var(--gold); }
 .cd-zeile { display: block; }
 .countdown p .cd-zeile:not(.cd-gold) { color: inherit; }
-.cd-gold { display: flex; justify-content: space-between; gap: .6em; }
+.countdown p.cd-datum { color: var(--gold); } /* Datum rechts neben den Zahlenfeldern, auf Höhe von „In“ */
 .cd-text { min-width: 12em; } /* Platz für den längsten Eventnamen, damit nichts springt */
 .zaehler div { perspective: 400px; }
 .zaehler b { transform-origin: 50% 0; }
