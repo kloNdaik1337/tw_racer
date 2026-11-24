@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Spenden – TW Racer</title>
+  <title>Spenden &amp; Sponsoring – TW Racer</title>
   <meta name="description" content="Spende für die sozialen Projekte von TW Racer.">
   <link rel="icon" href="img/bildmarke.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
@@ -32,7 +32,14 @@
           <li><a href="sponsoren.html">Sponsoren</a></li>
           <li><a href="ueber-uns.html">Über uns</a></li>
           <li><a href="kontakt.html">Kontakt</a></li>
-          <li><a href="spenden.html" style="color:var(--gold)" aria-current="page">Spenden</a></li>
+          <li class="hat-menue"><a href="spenden.html" style="color:var(--gold)" aria-current="page">Spenden</a>
+            <ul class="untermenue">
+              <li><a href="spenden.html#privat">Privat spenden</a></li>
+              <li><a href="spenden.html#privat">Kleinsponsor werden</a></li>
+              <li><a href="spenden.html#unternehmen">Für Unternehmen</a></li>
+              <li><a href="spenden.html#bewerbung">Sponsorbewerbung</a></li>
+            </ul>
+          </li>
           <li><a class="insta" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="TW Racer auf Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></li>
         </ul>
       </nav>
@@ -42,31 +49,162 @@
   <main>
     <section class="seiten-kopf">
       <div class="container">
-        <span class="eyebrow">Spenden</span>
-        <h1>Jeder Euro bewegt etwas</h1>
-        <p>Deine Spende geht vollständig an die sozialen Projekte von [Name des Trägers], die wir als Team unterstützen.</p>
-      </div>
-    </section>
-    <section class="abschnitt">
-      <div class="container raster raster-2" style="align-items:start">
-        <div>
-          <h2>Online spenden</h2>
-      <p class="platzhalter-hinweis"><b>Platzhalter:</b> Der Spendenknopf wird mit dem Spendenkonto oder PayPal-/Spendenportal des Trägers verknüpft, sobald die Daten da sind.</p>
-          <p>Schnell und sicher online spenden:</p>
-          <a class="btn btn-gold" href="#" style="font-size:1.1rem">Jetzt spenden</a>
-          <p style="margin-top:28px">Ab [300 €] erhältst du automatisch eine Zuwendungsbestätigung für das Finanzamt. Für kleinere Beträge reicht in der Regel der Kontoauszug.</p>
-        </div>
-        <div class="karte"><div class="karte-text">
-          <h3>Per Überweisung</h3>
-          <p>Empfänger: [Name des Trägers]<br>
-          IBAN: [DE00 0000 0000 0000 0000 00]<br>
-          BIC: [XXXXXXXX]<br>
-          Verwendungszweck: <b>TW Racer</b></p>
-          <p>Fragen zur Spende? <a href="kontakt.html">Schreib uns</a>.</p>
-        </div></div>
+        <span class="eyebrow">Spenden &amp; Sponsoring</span>
+        <h1>Fahr mit.<br>Unterstütze uns.</h1>
+        <p>Ob 10 € oder ein Logo auf unserem Trikot: Jede Unterstützung fließt in die sozialen Projekte von [Name des Trägers] in Koblenz.</p>
+        <p style="margin-top:28px"><a class="btn btn-gold" href="#privat">Privat &amp; Kleinsponsoren</a> &nbsp; <a class="btn btn-rahmen" href="#unternehmen">Für Unternehmen</a></p>
       </div>
     </section>
 
+    <!-- ===== Teil 1: Privatspenden & Kleinsponsoren ===== -->
+    <section class="abschnitt" id="privat">
+      <div class="container">
+        <div class="abschnitt-kopf">
+          <span class="eyebrow">Für alle</span>
+          <h2>Privat spenden.</h2>
+          <p>Wähle einen Betrag. Du wirst dann zur sicheren Spendenseite von [Name des Trägers] weitergeleitet.</p>
+        </div>
+        <p class="platzhalter-hinweis"><b>Platzhalter:</b> Der Spendenknopf wird mit dem Spendenportal oder PayPal-Konto des Trägers verknüpft, sobald die Daten da sind. Beträge und Beispiele bitte anpassen.</p>
+
+        <div class="raster raster-2" style="align-items:start">
+          <div>
+            <fieldset class="auswahl betraege">
+              <legend>Betrag</legend>
+              <label><input type="radio" name="betrag" value="10"><span>10 €</span></label>
+              <label><input type="radio" name="betrag" value="25" checked><span>25 €</span></label>
+              <label><input type="radio" name="betrag" value="50"><span>50 €</span></label>
+              <label><input type="radio" name="betrag" value="100"><span>100 €</span></label>
+            </fieldset>
+            <ul class="wirkung">
+              <li><b>10 €</b> [z. B. Trinkflaschen für ein Kinder-Radprojekt]</li>
+              <li><b>25 €</b> [z. B. ein Helm für ein Kind, das sonst keinen hätte]</li>
+              <li><b>50 €</b> [z. B. Startgeld für eine Jugendliche beim Benefizrennen]</li>
+              <li><b>100 €</b> [z. B. ein Fahrrad-Check für ein ganzes Projekt]</li>
+            </ul>
+            <a class="btn btn-gruen" href="#" style="font-size:1.1rem">Jetzt spenden</a>
+            <p style="margin-top:20px;font-size:.92rem">Ab [300 €] erhältst du automatisch eine Zuwendungsbestätigung für das Finanzamt. Für kleinere Beträge reicht in der Regel der Kontoauszug.</p>
+          </div>
+          <div class="karte"><div class="karte-text">
+            <h3>Per Überweisung</h3>
+            <p>Empfänger: [Name des Trägers]<br>
+            IBAN: [DE00 0000 0000 0000 0000 00]<br>
+            BIC: [XXXXXXXX]<br>
+            Verwendungszweck: <b>TW Racer</b></p>
+            <p style="margin:0">Fragen zur Spende? <a href="kontakt.html">Schreib uns</a>.</p>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt weiss">
+      <div class="container">
+        <div class="abschnitt-kopf">
+          <span class="eyebrow">Regelmäßig dabei</span>
+          <h2>Kleinsponsor werden.</h2>
+          <p>Für Freunde, Familie, Nachbarn und kleine Betriebe aus Koblenz, die uns dauerhaft begleiten wollen.</p>
+        </div>
+        <div class="nummern">
+          <div>
+            <span class="nummer">01</span>
+            <h3>Fördermitglied</h3>
+            <p class="preis">ab [5 €] / Monat</p>
+            <p>Monatlich ein kleiner Betrag, der planbar hilft. Du bekommst unseren Saison-Rückblick und eine Einladung zum Saisonabschluss.</p>
+          </div>
+          <div>
+            <span class="nummer">02</span>
+            <h3>Kilometer-Pate</h3>
+            <p class="preis">[10 Cent] / km</p>
+            <p>Du spendest für jeden Kilometer, den wir bei einem Event fahren. Am Ende der Saison zählen wir zusammen.</p>
+          </div>
+          <div>
+            <span class="nummer">03</span>
+            <h3>Unterstützerwand</h3>
+            <p class="preis">ab [100 €] / Jahr</p>
+            <p>Dein Name oder dein kleiner Betrieb auf unserer Unterstützerwand hier auf der Webseite.</p>
+          </div>
+        </div>
+        <p style="margin-top:40px"><a class="btn btn-gruen" href="kontakt.html#formular">Kleinsponsor werden</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Teil 2: Sponsorbewerbung für Unternehmen ===== -->
+    <section class="abschnitt schwarz" id="unternehmen">
+      <div class="container">
+        <div class="abschnitt-kopf">
+          <span class="eyebrow">Für Unternehmen</span>
+          <h2>Werdet Teampartner.</h2>
+          <p>Euer Logo fährt bei jeder Ausfahrt, jedem Event und auf jedem Teamfoto mit. Gleichzeitig unterstützt ihr soziale Projekte in Koblenz, sichtbar und nachvollziehbar.</p>
+        </div>
+        <div class="nummern" style="margin-bottom:clamp(48px,7vw,96px)">
+          <div><span class="nummer">Sichtbarkeit</span><h3>[3] Treffs pro Woche</h3><p>Euer Logo ist ganzjährig in Koblenz und Umgebung unterwegs, dazu bei den großen Events der Saison.</p></div>
+          <div><span class="nummer">Wirkung</span><h3>100 % sozial</h3><p>Sponsorengelder fließen in Trikots, Startgelder und die Projekte von [Name des Trägers]. Wir zeigen euch, was damit passiert.</p></div>
+          <div><span class="nummer">Team</span><h3>Gemeinsam fahren</h3><p>Auf Wunsch fahren eure Mitarbeitenden mit, z. B. bei einer gemeinsamen Benefiz-Tour.</p></div>
+        </div>
+
+        <h3 style="font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:24px">Pakete</h3>
+        <p class="platzhalter-hinweis"><b>Platzhalter:</b> Pakete und Preise sind Beispiele.</p>
+        <div class="raster raster-3">
+          <div class="karte"><div class="karte-text"><span class="eyebrow">Bronze</span><h3>Unterstützer</h3><p class="preis">ab [250 €] / Saison</p>
+            <ul class="haken"><li>Logo auf der Webseite</li><li>Erwähnung in Social Media</li><li>Spendenbescheinigung oder Rechnung</li></ul></div></div>
+          <div class="karte" style="border-color:var(--gold)"><div class="karte-text"><span class="eyebrow">Silber</span><h3>Teampartner</h3><p class="preis">ab [1.000 €] / Saison</p>
+            <ul class="haken"><li>Alles aus Bronze</li><li>Logo auf dem Trikot (Ärmel)</li><li>Einladung zu Team-Events</li></ul></div></div>
+          <div class="karte"><div class="karte-text"><span class="eyebrow">Gold</span><h3>Hauptsponsor</h3><p class="preis">ab [3.000 €] / Saison</p>
+            <ul class="haken"><li>Alles aus Silber</li><li>Großes Logo auf Brust und Rücken</li><li>Gemeinsame Benefiz-Aktion</li></ul></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt" id="bewerbung">
+      <div class="container raster raster-2" style="align-items:start">
+        <div>
+          <span class="eyebrow">Sponsorbewerbung</span>
+          <h2>Lasst uns reden.</h2>
+          <p>Füllt das Formular aus, wir melden uns innerhalb weniger Tage mit unserer Sponsoring-Mappe und einem Vorschlag, der zu euch passt.</p>
+          <p>Lieber direkt? <a href="mailto:sponsoring@example.de">sponsoring@example.de</a></p>
+        </div>
+        <div>
+          <p class="platzhalter-hinweis"><b>Platzhalter:</b> Das Formular verschickt noch nichts. Sobald der Webhost feststeht, wird es per E-Mail angebunden.</p>
+          <form class="formular" action="#" method="post">
+            <div class="zeile">
+              <div><label for="firma">Unternehmen</label><input id="firma" name="firma" required autocomplete="organization"></div>
+              <div><label for="web">Webseite</label><input id="web" name="webseite" type="url" placeholder="https://" autocomplete="url"></div>
+            </div>
+            <div class="zeile">
+              <div><label for="person">Ansprechperson</label><input id="person" name="ansprechperson" required autocomplete="name"></div>
+              <div><label for="funktion">Funktion</label><input id="funktion" name="funktion" placeholder="z. B. Marketing"></div>
+            </div>
+            <div class="zeile">
+              <div><label for="s-email">E-Mail</label><input id="s-email" name="email" type="email" required autocomplete="email"></div>
+              <div><label for="tel">Telefon</label><input id="tel" name="telefon" type="tel" autocomplete="tel"></div>
+            </div>
+            <div class="zeile">
+              <div>
+                <label for="paket">Interesse an</label>
+                <select id="paket" name="paket">
+                  <option>Noch offen</option>
+                  <option>Bronze: Unterstützer</option>
+                  <option>Silber: Teampartner</option>
+                  <option>Gold: Hauptsponsor</option>
+                  <option>Sachspende / Sonstiges</option>
+                </select>
+              </div>
+              <div>
+                <label for="start">Ab wann?</label>
+                <select id="start" name="start">
+                  <option>Saison 2027</option>
+                  <option>Sofort</option>
+                  <option>Später</option>
+                </select>
+              </div>
+            </div>
+            <div><label for="s-nachricht">Nachricht</label><textarea id="s-nachricht" name="nachricht" placeholder="Was ist euch wichtig? Gibt es Ideen für eine gemeinsame Aktion?"></textarea></div>
+            <label class="check"><input type="checkbox" name="mappe" checked> <span>Bitte schickt uns die Sponsoring-Mappe als PDF.</span></label>
+            <label class="check"><input type="checkbox" required> <span>Wir sind einverstanden, dass unsere Angaben zur Bearbeitung der Anfrage gespeichert werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
+            <div><button class="btn btn-gruen" type="submit">Sponsoring anfragen</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- ===== Fußzeile (auf jeder Seite gleich) ===== -->
@@ -90,7 +228,7 @@
         <div>
           <h3>Mitmachen</h3>
           <ul>
-            <li><a href="sponsoren.html">Sponsor werden</a></li>
+            <li><a href="spenden.html#unternehmen">Sponsor werden</a></li>
             <li><a href="spenden.html">Spenden</a></li>
             <li><a href="shop.html">Shop</a></li>
           </ul>

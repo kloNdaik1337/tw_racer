@@ -334,3 +334,11 @@ p { margin: 0 0 1em; }
 /* Sehr alte Browser ohne :has() zeigen einfach das erste Bild */
 @supports not selector(:has(*)) { .produkt-bild img:first-child { display: block; } }
 .p-classic .produkt-bild img { object-fit: cover; object-position: center top; }
+
+/* ---------- Spendenseite ---------- */
+.betraege span { min-width: 96px; padding: .7em 1em; font-size: 1.4rem; font-weight: 900; }
+.wirkung { list-style: none; padding: 0; margin: 8px 0 28px; border-top: 2px solid var(--anthrazit); }
+.wirkung li { padding: 12px 0; border-bottom: 1px solid rgba(31,35,38,.25); }
+.wirkung b { display: inline-block; min-width: 64px; font-family: var(--schrift-titel); font-weight: 900; }
+.abschnitt.schwarz .karte .haken li::before { color: var(--gold); }
+[id] { scroll-margin-top: 100px; }
