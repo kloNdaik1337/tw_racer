@@ -439,3 +439,66 @@ p { margin: 0 0 1em; }
 @media (max-width: 640px) { .schwebe-knopf { font-size: 1.1rem; padding: .75em 1em; box-shadow: 5px 5px 0 var(--gruen); } }
 /* Handy: Überschrift so groß wie möglich, aber „Gemeinschaft.“ passt noch in die Breite */
 @media (max-width: 640px) { .hero h1 { font-size: 11.6vw; } }
+
+/* ---------- Warenkorb ---------- */
+.nav { margin-left: auto; }
+.korb-link { position: relative; display: flex; align-items: center; color: var(--salbei); text-decoration: none; }
+.korb-link:hover { color: var(--gold); }
+.korb-link svg { width: 26px; height: 26px; }
+.korb-zahl {
+  position: absolute; top: -8px; right: -10px; min-width: 20px; height: 20px; padding: 0 5px;
+  background: var(--gold); color: var(--anthrazit); border: 2px solid var(--anthrazit);
+  font-family: var(--schrift-titel); font-weight: 900; font-size: .72rem; line-height: 16px; text-align: center;
+}
+.korb-zahl[hidden] { display: none; }
+@media (max-width: 1080px) {
+  .korb-link { margin-left: auto; order: 1; }
+  .menu-knopf { order: 2; }
+}
+.btn.ist-drin { background: var(--gold); border-color: var(--gold); color: var(--anthrazit); }
+
+.korb { display: grid; grid-template-columns: 1fr 380px; gap: clamp(24px, 4vw, 56px); align-items: start; }
+.korb[hidden], .korb-leer[hidden], .korb-danke[hidden] { display: none; }
+.korb-liste { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--anthrazit); }
+.korb-posten { display: grid; grid-template-columns: 110px 1fr auto; gap: 20px; padding: 20px 0; border-bottom: 2px solid var(--anthrazit); align-items: start; }
+.korb-bild { aspect-ratio: 1; background: #e6e1d6; border: 2px solid var(--anthrazit); overflow: hidden; }
+.korb-bild img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+.korb-text h3 { margin: 0 0 .2em; font-size: 1.25rem; }
+.korb-variante { margin: 0 0 12px; font-size: .92rem; color: #4a5048; }
+.korb-menge { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.korb-menge button {
+  width: 36px; height: 36px; border: 2px solid var(--anthrazit); background: transparent; color: var(--anthrazit);
+  font-family: var(--schrift-titel); font-weight: 900; font-size: 1.1rem; cursor: pointer;
+}
+.korb-menge button:hover { background: var(--anthrazit); color: var(--creme); }
+.korb-menge span { min-width: 28px; text-align: center; font-family: var(--schrift-titel); font-weight: 900; font-size: 1.1rem; }
+.korb-menge .korb-weg { width: auto; height: auto; border: 0; padding: 6px 0 6px 10px; font-size: .8rem; text-transform: uppercase; text-decoration: underline; }
+.korb-menge .korb-weg:hover { background: none; color: var(--gold); }
+.korb-preis { margin: 0; font-family: var(--schrift-titel); font-weight: 900; font-size: 1.3rem; white-space: nowrap; }
+
+.korb-kasse { background: var(--anthrazit); color: var(--salbei); padding: 28px; box-shadow: 8px 8px 0 var(--gruen); position: sticky; top: calc(var(--kopf) + 24px); }
+.korb-kasse h2 { color: var(--creme); font-size: 1.6rem; margin: 0 0 16px; }
+.korb-summen { display: grid; grid-template-columns: 1fr auto; gap: 10px 0; margin: 0 0 22px; }
+.korb-summen dd { padding-left: 16px; }
+.korb-summen dt, .korb-summen dd { margin: 0; }
+.korb-summen dd { text-align: right; font-weight: 700; color: var(--creme); }
+.korb-summen small { font-size: .75rem; opacity: .8; }
+.korb-summen .gesamt { border-top: 2px solid var(--salbei); padding-top: 12px; font-family: var(--schrift-titel); font-weight: 900; font-size: 1.3rem; color: var(--gold); }
+.korb-haken { display: flex; gap: 10px; align-items: flex-start; font-size: .9rem; margin-bottom: 18px; cursor: pointer; }
+.korb-haken input { width: 20px; height: 20px; accent-color: var(--gold); flex: none; margin-top: 1px; }
+.korb-haken a, .korb-info a { color: var(--creme); }
+.korb-weiter { width: 100%; }
+.korb-weiter:disabled { opacity: .45; cursor: not-allowed; }
+.korb-weiter:disabled:hover { background: var(--gold); border-color: var(--gold); }
+.korb-info { font-size: .8rem; margin: 12px 0 0; }
+.paypal-knoepfe:not(:empty) { margin-top: 18px; background: var(--creme); padding: 16px 16px 4px; }
+.korb-fehler { margin: 14px 0 0; color: var(--anthrazit); background: var(--gold); padding: 10px 12px; font-size: .9rem; }
+.korb-leer, .korb-danke { max-width: 620px; }
+.korb-danke h2 { margin-top: 0; }
+
+@media (max-width: 860px) {
+  .korb { grid-template-columns: 1fr; }
+  .korb-kasse { position: static; }
+  .korb-posten { grid-template-columns: 80px 1fr; }
+  .korb-preis { grid-column: 2; }
+}

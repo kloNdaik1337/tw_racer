@@ -45,6 +45,7 @@
           <li><a class="insta" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="TW Racer auf Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></li>
         </ul>
       </nav>
+      <a class="korb-link" href="warenkorb.html" aria-label="Warenkorb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="korb-zahl" data-korb-zahl hidden>0</span></a>
     </div>
   </header>
 
@@ -58,11 +59,11 @@
     </section>
     <section class="abschnitt">
       <div class="container">
-      <p class="platzhalter-hinweis"><b>Platzhalter:</b> Produktnamen und Preise sind Vorschläge. Der richtige Online-Shop (Warenkorb, Bezahlung) kommt in einem nächsten Schritt. Bis dahin bestellst du per Kontaktformular: einfach Modell, Variante und Größe in die Nachricht schreiben.</p>
+      <p class="platzhalter-hinweis"><b>Testmodus:</b> Preise sind Vorschläge, und die Bezahlung läuft über den PayPal-Testmodus. Es wird kein echtes Geld abgebucht.</p>
         <div class="raster raster-3 produkte">
 
           <!-- Produkt 1: Langarmtrikot Rhein & Mosel -->
-          <article class="karte produkt">
+          <article class="karte produkt" data-id="rhein-mosel" data-name="Langarmtrikot Rhein &amp; Mosel" data-preis="119">
             <div class="produkt-bild" style="background:#eae1da">
               <img src="img/shop/langarm-rhein-mosel.jpg" alt="Langarmtrikot Rhein &amp; Mosel in Grün mit goldenen Flusslinien" width="768" height="1024">
             </div>
@@ -79,12 +80,12 @@
                 <label><input type="radio" name="p1-groesse" value="XL"><span>XL</span></label>
                 <label><input type="radio" name="p1-groesse" value="XXL"><span>XXL</span></label>
               </fieldset>
-              <a class="btn btn-gruen" href="kontakt.html#formular">Anfragen</a>
+              <button type="button" class="btn btn-gruen" data-in-korb>In den Warenkorb</button>
             </div>
           </article>
 
           <!-- Produkt 2: Kurzarmtrikot Classic (4 Varianten) -->
-          <article class="karte produkt p-classic">
+          <article class="karte produkt p-classic" data-id="classic" data-name="Kurzarmtrikot Classic" data-preis="89">
             <div class="produkt-bild" style="background:#d8d5d4">
               <img data-v="creme-schlicht" src="img/shop/kurzarm-creme-schlicht.jpg" alt="Kurzarmtrikot Classic, Schrift Creme, schlicht" width="599" height="556">
               <img data-v="gold-schlicht" src="img/shop/kurzarm-gold-schlicht.jpg" alt="Kurzarmtrikot Classic, Schrift Gold, schlicht" width="599" height="556">
@@ -114,12 +115,12 @@
                 <label><input type="radio" name="p2-groesse" value="XL"><span>XL</span></label>
                 <label><input type="radio" name="p2-groesse" value="XXL"><span>XXL</span></label>
               </fieldset>
-              <a class="btn btn-gruen" href="kontakt.html#formular">Anfragen</a>
+              <button type="button" class="btn btn-gruen" data-in-korb>In den Warenkorb</button>
             </div>
           </article>
 
           <!-- Produkt 3: Langarmtrikot Contour (2 Varianten) -->
-          <article class="karte produkt p-contour">
+          <article class="karte produkt p-contour" data-id="contour" data-name="Langarmtrikot Contour" data-preis="119">
             <div class="produkt-bild" style="background:#eee4dc">
               <img data-v="gold" src="img/shop/langarm-contour-gold.jpg" alt="Langarmtrikot Contour mit goldenem Logo" width="360" height="360">
               <img data-v="creme" src="img/shop/langarm-contour-creme.jpg" alt="Langarmtrikot Contour mit cremefarbenem Logo" width="360" height="360">
@@ -142,7 +143,7 @@
                 <label><input type="radio" name="p3-groesse" value="XL"><span>XL</span></label>
                 <label><input type="radio" name="p3-groesse" value="XXL"><span>XXL</span></label>
               </fieldset>
-              <a class="btn btn-gruen" href="kontakt.html#formular">Anfragen</a>
+              <button type="button" class="btn btn-gruen" data-in-korb>In den Warenkorb</button>
             </div>
           </article>
 
@@ -195,5 +196,6 @@
     </div>
   </footer>
 
+  <script src="js/korb.js" defer></script>
 </body>
 </html>

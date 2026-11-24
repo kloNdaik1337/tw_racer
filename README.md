@@ -72,3 +72,12 @@ Fotos vorher verkleinern (ca. 1600 px breit reicht), damit die Seite schnell lä
 
 Die Seite lädt bewusst nichts von fremden Servern (keine Google Fonts, kein Tracking).
 Die Schriften liegen im Ordner `fonts/` und werden mit hochgeladen.
+
+
+## Shop: Warenkorb und PayPal
+
+- Der Warenkorb wird nur im Browser der Besucher gespeichert (`js/korb.js`). Preise stehen in `shop.html` am Produkt (`data-preis="119"`).
+- Bezahlung: `js/kasse.js`. Oben stehen `PAYPAL_CLIENT_ID` (`'test'` = Testmodus) und `VERSAND` (Versandkosten).
+- Für echte Zahlungen: PayPal-Geschäftskonto anlegen, unter developer.paypal.com eine Live-App erstellen und deren Client-ID in `js/kasse.js` eintragen.
+- Wichtig: Die Seite hat keinen eigenen Server. Vor dem Versand jeder Bestellung in PayPal kurz prüfen, ob der bezahlte Betrag zu den Artikeln passt.
+- Vor dem echten Start: AGB, Widerrufsbelehrung und Datenschutz (PayPal-Abschnitt) vom Träger prüfen lassen und die Links im Warenkorb eintragen.
