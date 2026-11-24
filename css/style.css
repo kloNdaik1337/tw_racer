@@ -365,7 +365,7 @@ p { margin: 0 0 1em; }
 
 .challenge-stand { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px 24px; margin-top: 18px; }
 .challenge-stand p { margin: 0; font-family: var(--schrift-titel); font-weight: 900; text-transform: uppercase; letter-spacing: -.02em; }
-.stand-zahl { font-size: clamp(1.8rem, 4vw, 3.2rem); color: var(--creme); line-height: 1; }
+.stand-zahl { font-size: clamp(1.21rem, 2.2vw, 1.76rem); /* 10 % größer als .stand-ziel */ color: var(--creme); line-height: 1; }
 .stand-zahl span { color: var(--gold); white-space: nowrap; }
 .stand-ziel { font-size: clamp(1.1rem, 2vw, 1.6rem); color: var(--salbei); }
 
