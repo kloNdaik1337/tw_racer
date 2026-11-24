@@ -169,7 +169,6 @@ p { margin: 0 0 1em; }
 .hero .container { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 40px; }
 .hero h1 { font-size: clamp(3.4rem, min(11vw, 12vh), 10.5rem); line-height: .86; margin: 0; letter-spacing: -.035em; color: var(--salbei); }
 .hero h1 span { color: var(--gold); }
-.hero h1 .creme { color: var(--creme); font-style: normal; }
 
 /* Countdown */
 .countdown { display: flex; align-items: flex-end; gap: 18px; flex-wrap: wrap; }
