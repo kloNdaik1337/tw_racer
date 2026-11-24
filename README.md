@@ -57,6 +57,8 @@ Fotos vorher verkleinern (ca. 1600 px breit reicht), damit die Seite schnell lä
 
 ## Noch offen
 
+- **Vor dem echten Livegang:** in allen `.html`-Dateien die Zeile `<meta name="robots" content="noindex, nofollow">` löschen (sperrt die Testversion für Google).
+
 - Echte Texte, Fotos (vor allem ein starkes Startbild), Termine, Sponsoren
 - Echten Instagram-Link eintragen (steht jetzt auf instagram.com)
 - Countdown-Datum auf das echte erste Event setzen
