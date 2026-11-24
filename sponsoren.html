@@ -67,11 +67,55 @@
       </div>
     </section>
 
-    <section class="abschnitt schwarz">
+    <section class="abschnitt schwarz" id="challenge">
       <div class="container">
-        <div class="abschnitt-kopf"><span class="eyebrow">Für Unternehmen</span><h2>Euer Logo auf unserem Trikot.</h2>
-          <p>Pakete ab [250 €] pro Saison, vom Logo auf der Webseite bis zum Hauptsponsor auf Brust und Rücken. Alle Pakete und das Bewerbungsformular findet ihr auf unserer Spendenseite.</p></div>
-        <a class="btn btn-gold" href="spenden.html#unternehmen">Pakete ansehen</a> &nbsp; <a class="btn btn-rahmen" href="spenden.html#bewerbung">Sponsoring anfragen</a>
+        <div class="abschnitt-kopf"><span class="eyebrow">Euer Logo auf unserem Trikot</span><h2>Fordert uns heraus.</h2>
+          <p>Statt eines festen Betrags setzt ihr uns ein Kilometer-Ziel. Ihr legt fest, was euch jeder Kilometer wert ist, und packt für jeden Meilenstein einen Bonus obendrauf. Je mehr wir fahren, desto mehr bewegt ihr, und euer Logo fährt auf dem Trikot jeden Kilometer mit.</p></div>
+
+        <p class="platzhalter-hinweis"><b>Beispiel:</b> Sponsor, Regel, Kilometerstand und Zitat sind zur Veranschaulichung ausgedacht.</p>
+
+        <!-- ===== Kilometer-Challenge (Beispiel) =====
+             Kilometerstand ändern: Breite bei style="--stand: 75.38%" (= km / 100.000)
+             und die Zahlen im Text darunter anpassen. -->
+        <div class="challenge">
+          <div class="challenge-kopf">
+            <div><span class="eyebrow">Challenge 2027 · Beispiel-Sponsor [Firma]</span>
+              <p class="challenge-regel">1 Cent pro Kilometer <span>+ 150 € Bonus bei 25.000 / 50.000 / 75.000 km · 300 € Bonus bei 100.000 km</span></p></div>
+          </div>
+
+          <div class="leiste" role="progressbar" aria-valuemin="0" aria-valuemax="100000" aria-valuenow="75380" aria-label="Gefahrene Kilometer">
+            <div class="leiste-fuellung" style="--stand: 75.38%"></div>
+            <span class="leiste-marke" style="left:25%"></span>
+            <span class="leiste-marke" style="left:50%"></span>
+            <span class="leiste-marke" style="left:75%"></span>
+          </div>
+
+          <div class="challenge-stand">
+            <p class="stand-zahl">75.380 km <span>= 1.203,80 €</span></p>
+            <p class="stand-ziel">Ziel: 100.000 km</p>
+          </div>
+
+          <ol class="skala">
+            <li class="erreicht"><b>25.000 km</b><span>+150 € Bonus</span></li>
+            <li class="erreicht"><b>50.000 km</b><span>+150 € Bonus</span></li>
+            <li class="erreicht"><b>75.000 km</b><span>+150 € Bonus</span></li>
+            <li><b>100.000 km</b><span>+300 € Bonus</span></li>
+          </ol>
+
+          <div class="rechnung">
+            <div><span>75.380 km × 1 Cent</span><b>753,80 €</b></div>
+            <div><span>3 Boni erreicht × 150 €</span><b>450,00 €</b></div>
+            <div class="summe"><span>Stand heute</span><b>1.203,80 €</b></div>
+            <div class="ausblick"><span>Wenn wir die 100.000 km knacken</span><b>1.750,00 €</b></div>
+          </div>
+        </div>
+
+        <figure class="zitat">
+          <blockquote>„Wenn die Jungs die 100.000 km knacken, können wir endlich das Spielplatzprojekt in Lützel umsetzen.“</blockquote>
+          <figcaption>Dirk B., Geschäftsführer</figcaption>
+        </figure>
+
+        <p><a class="btn btn-gold" href="spenden.html#bewerbung">Challenge starten</a> &nbsp; <a class="btn btn-rahmen" href="spenden.html#unternehmen">Alle Pakete ansehen</a></p>
       </div>
     </section>
 

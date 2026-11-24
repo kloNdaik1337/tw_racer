@@ -342,3 +342,50 @@ p { margin: 0 0 1em; }
 .wirkung b { display: inline-block; min-width: 64px; font-family: var(--schrift-titel); font-weight: 900; }
 .abschnitt.schwarz .karte .haken li::before { color: var(--gold); }
 [id] { scroll-margin-top: 100px; }
+
+/* ---------- Kilometer-Challenge (Sponsoren) ---------- */
+.challenge { border: 2px solid var(--salbei); padding: clamp(22px, 4vw, 44px); margin-bottom: clamp(40px, 6vw, 72px); }
+.challenge-regel { font-family: var(--schrift-titel); font-weight: 900; text-transform: uppercase; font-size: clamp(1.3rem, 2.4vw, 2rem); line-height: 1.05; color: var(--creme); margin: 0 0 28px; }
+.challenge-regel span { display: block; font-size: .55em; color: var(--salbei); margin-top: 6px; letter-spacing: .01em; }
+
+.leiste {
+  position: relative; height: clamp(38px, 5vw, 54px);
+  border: 3px solid var(--salbei); border-radius: 999px; padding: 5px;
+  background: var(--anthrazit-tief);
+}
+.leiste-fuellung {
+  height: 100%; width: var(--stand); border-radius: 999px;
+  background: repeating-linear-gradient(-55deg, var(--salbei) 0 14px, #6f8a71 14px 28px);
+  background-size: 200% 100%;
+  animation: leiste-laufen 1.6s linear infinite;
+}
+@keyframes leiste-laufen { to { background-position: -34.18px 0; } }
+@media (prefers-reduced-motion: reduce) { .leiste-fuellung { animation: none; } }
+.leiste-marke { position: absolute; top: -10px; bottom: -10px; width: 3px; background: var(--gold); transform: translateX(-50%); }
+
+.challenge-stand { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px 24px; margin-top: 18px; }
+.challenge-stand p { margin: 0; font-family: var(--schrift-titel); font-weight: 900; text-transform: uppercase; letter-spacing: -.02em; }
+.stand-zahl { font-size: clamp(1.8rem, 4vw, 3.2rem); color: var(--creme); line-height: 1; }
+.stand-zahl span { color: var(--gold); white-space: nowrap; }
+.stand-ziel { font-size: clamp(1.1rem, 2vw, 1.6rem); color: var(--salbei); }
+
+.skala { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 2px solid rgba(143,166,144,.4); }
+.skala li { padding: 14px 0 0 12px; text-align: right; border-right: 3px solid transparent; font-family: var(--schrift-titel); text-transform: uppercase; line-height: 1.1; opacity: .55; }
+.skala b { display: block; font-weight: 900; font-size: clamp(.95rem, 1.6vw, 1.25rem); }
+.skala span { font-weight: 800; font-size: .85rem; }
+.skala li.erreicht { opacity: 1; }
+.skala li { margin-right: -1.5px; }
+.skala li.erreicht b::before { content: "✓ "; color: var(--gold); }
+.skala li.erreicht span { color: var(--gold); }
+@media (max-width: 640px) { .skala { grid-template-columns: 1fr 1fr; row-gap: 12px; } .skala li { text-align: left; padding-left: 0; } }
+
+.rechnung { margin-top: 32px; max-width: 560px; font-size: 1rem; }
+.rechnung div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid rgba(143,166,144,.3); }
+.rechnung b { font-family: var(--schrift-titel); font-weight: 900; color: var(--creme); white-space: nowrap; }
+.rechnung .summe { border-bottom: 2px solid var(--salbei); }
+.rechnung .summe span, .rechnung .summe b { font-family: var(--schrift-titel); font-weight: 900; text-transform: uppercase; font-size: 1.25rem; color: var(--gold); }
+.rechnung .ausblick { border: 0; opacity: .8; }
+
+.zitat { margin: 0 0 clamp(40px, 6vw, 64px); padding-left: clamp(18px, 3vw, 32px); border-left: 6px solid var(--gold); }
+.zitat blockquote { margin: 0; font-family: var(--schrift-titel); font-weight: 900; font-style: italic; font-size: clamp(1.6rem, 3.6vw, 3rem); line-height: 1.05; letter-spacing: -.02em; color: var(--creme); }
+.zitat figcaption { margin-top: 14px; font-family: var(--schrift-titel); font-weight: 800; text-transform: uppercase; color: var(--salbei); }
