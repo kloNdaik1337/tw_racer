@@ -54,13 +54,18 @@
       <div class="container">
         <h1>Ausfahrten.<br>Gemeinschaft.<br>Wettkampf.<br><span>Spenden.<br>Koblenz.</span></h1>
 
-        <!-- Countdown: Datum bei data-ziel anpassen -->
-        <div class="countdown" data-ziel="2027-05-01T09:00:00">
-          <p>Saison 2027.<br>Erste Ausfahrt<br><span>in</span></p>
+        <!-- Countdown: wechselt alle 3 Sekunden zwischen den Events.
+             Events (Name, Datum) stehen oben in js/countdown.js -->
+        <div class="countdown" data-countdown>
+          <p class="cd-text">
+            <span class="cd-zeile">Saison 2027.</span>
+            <span class="cd-zeile cd-blende" data-name>Ötztaler – Sölden</span>
+            <span class="cd-zeile cd-gold"><span>In</span><span class="cd-blende" data-datum>31.08.2027</span></span>
+          </p>
           <div class="zaehler">
-            <div><b data-t>159</b><small>TAGE</small></div>
-            <div><b data-s>11</b><small>STD</small></div>
-            <div><b data-m>45</b><small>MIN</small></div>
+            <div><b data-t>279</b><small>TAGE</small></div>
+            <div><b data-s>00</b><small>STD</small></div>
+            <div><b data-m>33</b><small>MIN</small></div>
           </div>
         </div>
       </div>
