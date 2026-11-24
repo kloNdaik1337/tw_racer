@@ -394,3 +394,4 @@ p { margin: 0 0 1em; }
 .zitat { margin: 0 0 clamp(40px, 6vw, 64px); padding-left: clamp(18px, 3vw, 32px); border-left: 6px solid var(--gold); }
 .zitat blockquote { margin: 0; font-family: var(--schrift-titel); font-weight: 900; font-style: italic; font-size: clamp(1.6rem, 3.6vw, 3rem); line-height: 1.05; letter-spacing: -.02em; color: var(--creme); }
 .zitat figcaption { margin-top: 14px; font-family: var(--schrift-titel); font-weight: 800; text-transform: uppercase; color: var(--salbei); }
+#challenge .abschnitt-kopf .eyebrow { font-size: 1.0625rem; } /* 25 % größer als normal */
