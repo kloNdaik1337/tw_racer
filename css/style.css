@@ -395,3 +395,25 @@ p { margin: 0 0 1em; }
 .zitat blockquote { margin: 0; font-family: var(--schrift-titel); font-weight: 900; font-style: italic; font-size: clamp(1.6rem, 3.6vw, 3rem); line-height: 1.05; letter-spacing: -.02em; color: var(--creme); }
 .zitat figcaption { margin-top: 14px; font-family: var(--schrift-titel); font-weight: 800; text-transform: uppercase; color: var(--salbei); }
 #challenge .abschnitt-kopf .eyebrow { font-size: 1.328rem; } /* 2 × 25 % größer als normal */
+
+/* ---------- Schwebender Knopf „Laufende Challenges“ (Sponsoren) ---------- */
+.schwebe-knopf {
+  position: fixed; right: clamp(16px, 3vw, 32px); bottom: clamp(16px, 3vw, 32px); z-index: 60;
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: .85em 1.3em;
+  background: var(--gold); color: var(--anthrazit);
+  border: 2px solid var(--anthrazit);
+  box-shadow: 6px 6px 0 var(--gruen);
+  font-family: var(--schrift-titel); font-weight: 900; font-size: 1rem; text-transform: uppercase; text-decoration: none;
+  transition: transform .15s, box-shadow .15s, background .15s;
+}
+.schwebe-knopf:hover { color: var(--anthrazit); background: var(--salbei); transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--gruen); }
+.schwebe-knopf:focus-visible { outline: 3px solid var(--creme); outline-offset: 3px; }
+.live-punkt { width: 10px; height: 10px; border-radius: 50%; background: var(--gruen); position: relative; flex: none; }
+.live-punkt::after {
+  content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--gruen);
+  animation: live-puls 1.6s ease-out infinite;
+}
+@keyframes live-puls { from { transform: scale(.6); opacity: 1; } to { transform: scale(1.6); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .live-punkt::after { animation: none; } }
+@media (max-width: 640px) { .schwebe-knopf { font-size: .85rem; padding: .75em 1em; box-shadow: 4px 4px 0 var(--gruen); } }
