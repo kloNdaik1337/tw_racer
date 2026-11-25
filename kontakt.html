@@ -61,8 +61,9 @@
       <div class="container raster raster-2" style="align-items:start">
         <div>
           <h2 id="formular">Kontaktformular</h2>
-      <p class="platzhalter-hinweis"><b>Platzhalter:</b> Das Formular verschickt noch nichts. Sobald klar ist, bei welchem Webhoster die Seite liegt, binden wir den Versand an.</p>
-          <form class="formular" action="#" method="post">
+          <form class="formular" action="senden.php" method="post">
+            <input type="hidden" name="formular" value="kontakt">
+            <div class="honig" aria-hidden="true"><label for="k-zusatz">Bitte leer lassen</label><input id="k-zusatz" name="adresse_zusatz" tabindex="-1" autocomplete="off"></div>
             <div class="zeile">
               <div><label for="name">Name</label><input id="name" name="name" required autocomplete="name"></div>
               <div><label for="email">E-Mail</label><input id="email" name="email" type="email" required autocomplete="email"></div>
@@ -78,7 +79,7 @@
               </select>
             </div>
             <div><label for="nachricht">Nachricht</label><textarea id="nachricht" name="nachricht" required></textarea></div>
-            <label class="check"><input type="checkbox" required> <span>Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage gespeichert werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
+            <label class="check"><input type="checkbox" name="einwilligung" value="ja" required> <span>Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage gespeichert werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
             <div><button class="btn btn-gruen" type="submit">Nachricht senden</button></div>
           </form>
         </div>

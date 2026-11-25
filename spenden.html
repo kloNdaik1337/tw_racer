@@ -166,8 +166,9 @@
           <p>Lieber direkt? <a href="mailto:sponsoring@example.de">sponsoring@example.de</a></p>
         </div>
         <div>
-          <p class="platzhalter-hinweis"><b>Platzhalter:</b> Das Formular verschickt noch nichts. Sobald der Webhost feststeht, wird es per E-Mail angebunden.</p>
-          <form class="formular" action="#" method="post">
+          <form class="formular" action="senden.php" method="post">
+            <input type="hidden" name="formular" value="sponsoring">
+            <div class="honig" aria-hidden="true"><label for="s-zusatz">Bitte leer lassen</label><input id="s-zusatz" name="adresse_zusatz" tabindex="-1" autocomplete="off"></div>
             <div class="zeile">
               <div><label for="firma">Unternehmen</label><input id="firma" name="firma" required autocomplete="organization"></div>
               <div><label for="web">Webseite</label><input id="web" name="webseite" type="url" placeholder="https://" autocomplete="url"></div>
@@ -202,7 +203,7 @@
             </div>
             <div><label for="s-nachricht">Nachricht</label><textarea id="s-nachricht" name="nachricht" placeholder="Was ist euch wichtig? Gibt es Ideen für eine gemeinsame Aktion?"></textarea></div>
             <label class="check"><input type="checkbox" name="mappe" checked> <span>Bitte schickt uns die Sponsoring-Mappe als PDF.</span></label>
-            <label class="check"><input type="checkbox" required> <span>Wir sind einverstanden, dass unsere Angaben zur Bearbeitung der Anfrage gespeichert werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
+            <label class="check"><input type="checkbox" name="einwilligung" value="ja" required> <span>Wir sind einverstanden, dass unsere Angaben zur Bearbeitung der Anfrage gespeichert werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
             <div><button class="btn btn-gruen" type="submit">Sponsoring anfragen</button></div>
           </form>
         </div>

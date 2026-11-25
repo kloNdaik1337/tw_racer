@@ -502,3 +502,8 @@ p { margin: 0 0 1em; }
   .korb-posten { grid-template-columns: 80px 1fr; }
   .korb-preis { grid-column: 2; }
 }
+
+/* Spamschutz-Feld: für Menschen unsichtbar */
+.honig { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.rechtstext h2 { font-size: clamp(1.3rem, 2.4vw, 1.7rem); margin: 1.8em 0 .4em; }
+.rechtstext h2:first-of-type { margin-top: .6em; }
