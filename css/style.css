@@ -298,10 +298,10 @@ p { margin: 0 0 1em; }
 .formular .check input { width: auto; margin-top: .3em; }
 
 /* Hinweis für Platzhalter (später entfernen) */
-.platzhalter-hinweis { background: #fff3cf; border: 2px dashed var(--gold); color: #5c4818; padding: 12px 16px; font-size: .9rem; margin: 0 0 28px; }
+.platzhalter-hinweis { background: var(--gruen); border: 2px dashed var(--gold); color: var(--creme); padding: 12px 16px; font-size: .9rem; margin: 0 0 28px; }
 
 /* Shop-Teaser Startseite */
-.shop-teaser { display: grid; grid-template-columns: 1fr 1fr; min-height: 80vh; background: var(--gruen); color: var(--creme); }
+.shop-teaser { display: grid; grid-template-columns: 1fr 1fr; min-height: 80vh; background: var(--anthrazit); color: var(--salbei); }
 .shop-teaser .bild { background: #eae1da; overflow: hidden; }
 .shop-teaser .bild img { width: 100%; height: 100%; object-fit: cover; }
 .shop-teaser .text { display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; padding: clamp(32px, 6vw, 80px); }
@@ -425,7 +425,7 @@ p { margin: 0 0 1em; }
 #challenge .btn-rahmen { color: var(--anthrazit); border-color: var(--anthrazit); }
 #challenge .btn-rahmen:hover { background: var(--anthrazit); color: var(--creme); } /* 2 × 25 % größer als normal */
 
-/* ---------- Schwebender Knopf „Laufende Challenges“ (Sponsoren) ---------- */
+/* ---------- Schwebender Knopf: springt auf jeder Seite zur goldenen Sektion (#mitmachen) ---------- */
 .schwebe-knopf {
   position: fixed; right: clamp(16px, 3vw, 32px); top: calc(var(--kopf) + 16px); z-index: 40; /* rechts oben, unter dem Menü */
   display: inline-flex; align-items: center; gap: 13px;
@@ -565,3 +565,7 @@ html:not(.shop-offen) [data-korb-leer] { display: none !important; }
 }
 .fuss-sozial { display: flex; gap: 16px; align-items: center; margin-top: .6em; }
 .fuss-sozial svg { width: 26px; height: 26px; display: block; }
+
+/* Auf Anthrazit: grüne Knöpfe in Gold, damit sie sich abheben */
+.abschnitt.schwarz .btn-gruen { background: var(--gold); border-color: var(--gold); color: var(--anthrazit); }
+.abschnitt.schwarz .btn-gruen:hover { background: var(--salbei); border-color: var(--salbei); }
