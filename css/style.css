@@ -329,7 +329,7 @@ p { margin: 0 0 1em; }
 .produkte { align-items: start; }
 .produkt-bild { aspect-ratio: 1 / 1; position: relative; overflow: hidden; border-bottom: 2px solid var(--anthrazit); }
 .produkt-bild img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: none; }
-.produkt-bild img:only-child { display: block; }
+.produkt-bild img:only-of-type { display: block; }
 .produkt h3 { margin-bottom: .1em; }
 .auswahl { border: 0; padding: 0; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 6px; }
 .auswahl legend { font-family: var(--schrift-titel); font-weight: 800; font-size: .8rem; text-transform: uppercase; margin-bottom: 8px; padding: 0; }
@@ -352,7 +352,7 @@ p { margin: 0 0 1em; }
 .p-contour:has([value="gold"]:checked) img[data-v="gold"],
 .p-contour:has([value="creme"]:checked) img[data-v="creme"] { display: block; }
 /* Sehr alte Browser ohne :has() zeigen einfach das erste Bild */
-@supports not selector(:has(*)) { .produkt-bild img:first-child { display: block; } }
+@supports not selector(:has(*)) { .produkt-bild img:first-of-type { display: block; } }
 .p-classic .produkt-bild img { object-fit: cover; object-position: center top; }
 
 /* ---------- Spendenseite ---------- */
@@ -524,3 +524,25 @@ a.weg:hover { background: var(--salbei-hell); }
 .faq summary::after { content: "+"; position: absolute; right: 4px; top: 12px; font-size: 1.6rem; color: var(--gold); }
 .faq details[open] summary::after { content: "–"; }
 .faq details p { margin: 0 0 20px; }
+
+/* ---------- Shop „Bald erhältlich“ (Schalter in js/korb.js) ---------- */
+.bald-marke {
+  position: absolute; top: 16px; left: 16px; z-index: 2;
+  background: var(--gold); color: var(--anthrazit); border: 2px solid var(--anthrazit);
+  box-shadow: 4px 4px 0 var(--gruen);
+  padding: .45em .8em; font-family: var(--schrift-titel); font-weight: 900; font-size: .85rem; text-transform: uppercase;
+}
+.shop-teaser .bild { position: relative; }
+.shop-teaser .bald-marke { font-size: 1rem; top: 24px; left: 24px; }
+.bald-knopf { background: transparent; color: var(--anthrazit); border-style: dashed; cursor: default; }
+.shop-bald-hinweis { background: var(--gruen); color: var(--creme); padding: 14px 18px; margin: 0 0 28px; }
+.shop-bald-hinweis a { color: var(--gold); }
+.bezahl-liste li { font-size: 1.1rem; }
+/* Shop geschlossen (Standard) */
+html:not(.shop-offen) .korb-link,
+html:not(.shop-offen) [data-in-korb],
+html:not(.shop-offen) [data-korb],
+html:not(.shop-offen) [data-korb-leer] { display: none !important; }
+@media (max-width: 1080px) { html:not(.shop-offen) .menu-knopf { margin-left: auto; } }
+/* Shop offen */
+.shop-offen .bald-marke, .shop-offen .bald-knopf, .shop-offen .bald-only { display: none !important; }

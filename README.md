@@ -95,6 +95,8 @@ Die Schriften liegen im Ordner `fonts/` und werden mit hochgeladen.
 
 ## Shop: Warenkorb und PayPal
 
+- **Shop öffnen:** In `js/korb.js` ganz oben `var SHOP_OFFEN = false;` auf `true` stellen. Dann verschwinden die „Bald erhältlich“-Hinweise, und Warenkorb und PayPal sind aktiv.
+
 - Der Warenkorb wird nur im Browser der Besucher gespeichert (`js/korb.js`). Preise stehen in `shop.html` am Produkt (`data-preis="119"`).
 - Bezahlung: `js/kasse.js`. Oben stehen `PAYPAL_CLIENT_ID` (`'test'` = Testmodus) und `VERSAND` (Versandkosten).
 - Für echte Zahlungen: PayPal-Geschäftskonto anlegen, unter developer.paypal.com eine Live-App erstellen und deren Client-ID in `js/kasse.js` eintragen.

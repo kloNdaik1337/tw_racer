@@ -12,7 +12,7 @@ var VERSAND = 5.90; /* PLATZHALTER */
 
 (function () {
   var K = window.TWKorb;
-  if (!K || !document.querySelector('[data-korb]')) return;
+  if (!K || !K.offen || !document.querySelector('[data-korb]')) return;
 
   var $ = function (sel) { return document.querySelector(sel); };
   var bereich = $('[data-korb]'), liste = $('[data-korb-liste]'), leer = $('[data-korb-leer]');

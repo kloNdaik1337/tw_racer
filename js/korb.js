@@ -4,6 +4,11 @@
    (localStorage). Es gibt keinen Server und kein Konto.
    Preise stehen in shop.html (data-preis am Produkt).
    ========================================================= */
+/* SHOP-SCHALTER: false = „Bald erhältlich“ (Shop nur ansehen, kein Kauf).
+   true  = Warenkorb und PayPal sind aktiv. */
+var SHOP_OFFEN = false;
+if (SHOP_OFFEN) document.documentElement.classList.add('shop-offen');
+
 (function () {
   var SCHLUESSEL = 'twr-warenkorb';
 
@@ -79,6 +84,6 @@
     });
   });
 
-  window.TWKorb = { lesen: lesen, speichern: speichern, euro: euro };
+  window.TWKorb = { lesen: lesen, speichern: speichern, euro: euro, offen: SHOP_OFFEN };
   zaehlen();
 })();
