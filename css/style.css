@@ -546,3 +546,11 @@ html:not(.shop-offen) [data-korb-leer] { display: none !important; }
 @media (max-width: 1080px) { html:not(.shop-offen) .menu-knopf { margin-left: auto; } }
 /* Shop offen */
 .shop-offen .bald-marke, .shop-offen .bald-knopf, .shop-offen .bald-only { display: none !important; }
+
+/* Social-Icons im Menü */
+.nav .sozial { display: flex; gap: 14px; align-items: center; }
+@media (min-width: 1081px) and (max-width: 1240px) {
+  .nav > ul { gap: 16px; }
+  .nav a { font-size: .92rem; }
+  .logo img { height: 44px; }
+}
