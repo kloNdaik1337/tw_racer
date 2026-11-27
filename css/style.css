@@ -507,3 +507,20 @@ p { margin: 0 0 1em; }
 .honig { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .rechtstext h2 { font-size: clamp(1.3rem, 2.4vw, 1.7rem); margin: 1.8em 0 .4em; }
 .rechtstext h2:first-of-type { margin-top: .6em; }
+
+/* Spenden: drei Wege (ganze Spalte klickbar) */
+a.weg { display: block; color: inherit; text-decoration: none; transition: background .15s; }
+a.weg:hover { background: var(--salbei-hell); }
+.weg-pfeil { display: inline-block; margin-top: 8px; font-family: var(--schrift-titel); font-weight: 900; text-transform: uppercase; color: var(--gruen); border-bottom: 2px solid var(--gold); }
+
+/* Häufige Fragen */
+.faq { border-top: 2px solid var(--anthrazit); }
+.faq details { border-bottom: 2px solid var(--anthrazit); }
+.faq summary {
+  cursor: pointer; list-style: none; padding: 18px 40px 18px 0; position: relative;
+  font-family: var(--schrift-titel); font-weight: 900; font-size: 1.15rem; text-transform: uppercase;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 4px; top: 12px; font-size: 1.6rem; color: var(--gold); }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin: 0 0 20px; }
