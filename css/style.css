@@ -554,3 +554,5 @@ html:not(.shop-offen) [data-korb-leer] { display: none !important; }
   .nav a { font-size: .92rem; }
   .logo img { height: 44px; }
 }
+.fuss-sozial { display: flex; gap: 16px; align-items: center; margin-top: .6em; }
+.fuss-sozial svg { width: 26px; height: 26px; display: block; }
