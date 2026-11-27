@@ -569,3 +569,54 @@ html:not(.shop-offen) [data-korb-leer] { display: none !important; }
 /* Auf Anthrazit: grüne Knöpfe in Gold, damit sie sich abheben */
 .abschnitt.schwarz .btn-gruen { background: var(--gold); border-color: var(--gold); color: var(--anthrazit); }
 .abschnitt.schwarz .btn-gruen:hover { background: var(--salbei); border-color: var(--salbei); }
+
+/* ---------- Kopf auf allen Seiten wie auf der Startseite ---------- */
+/* Kopfzeile liegt transparent über dem Seitenkopf mit Höhenlinien-Bild */
+.kopf { position: absolute; left: 0; right: 0; background: transparent; }
+.kopf > .container { max-width: none; }
+.seiten-kopf {
+  position: relative; overflow: hidden;
+  background: var(--anthrazit) url("../img/hero-hintergrund.jpg") center/cover no-repeat;
+  padding-top: calc(var(--kopf) + clamp(60px, 8vw, 120px));
+}
+.seiten-kopf::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(31,35,38,.92), rgba(31,35,38,.35) 70%),
+              linear-gradient(to bottom, rgba(31,35,38,.85), rgba(31,35,38,0) 40%);
+}
+.seiten-kopf::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: url("../img/rauschen.png") repeat; background-size: 240px 240px;
+  mix-blend-mode: overlay; opacity: .22;
+}
+.seiten-kopf > .container { position: relative; z-index: 1; }
+
+/* Kilometerstand + Claim neben dem Logo */
+.kopf-info {
+  display: flex; align-items: center; gap: 18px; margin-right: auto;
+  padding-left: 20px; border-left: 2px solid rgba(143,166,144,.45);
+  text-decoration: none; font-family: var(--schrift-titel); text-transform: uppercase; line-height: 1;
+}
+.km-stand b { display: block; font-weight: 900; font-size: 1.45rem; letter-spacing: -.02em; color: var(--creme); white-space: nowrap; }
+.km-stand small { display: block; margin-top: 5px; font-weight: 800; font-size: .7rem; letter-spacing: .06em; color: var(--salbei); }
+.kopf-claim { font-weight: 900; font-size: .74rem; line-height: 1.12; letter-spacing: .02em; color: var(--salbei); }
+.kopf-claim em { font-style: normal; color: var(--gold); }
+.kopf-info:hover .km-stand b { color: var(--gold); }
+.logo { flex: none; }
+@media (min-width: 1081px) and (max-width: 1540px) { .nav > ul { gap: 18px; } }
+@media (min-width: 1081px) and (max-width: 1399px) { .kopf-claim { display: none; } }
+@media (max-width: 1080px) {
+  .kopf-info { padding-left: 14px; gap: 14px; }
+  .km-stand b { font-size: 1.15rem; }
+  .km-stand small { font-size: .62rem; }
+}
+@media (max-width: 760px) { .kopf-claim { display: none; } }
+@media (max-width: 420px) { .km-stand small { display: none; } .kopf-info { padding-left: 10px; margin-left: -10px; } .km-stand b { font-size: 1rem; } }
+@media (min-width: 1081px) and (max-width: 1240px) { .kopf-info { display: none; } }
+@media (max-width: 420px) { .logo img { height: 34px; } }
+.nav a, .menu-knopf { white-space: nowrap; }
+.nav .sozial svg { flex: none; }
+.kopf-innen > * { flex-shrink: 0; }
+@media (min-width: 1081px) and (max-width: 1560px) { .kopf-claim { display: none; } }
+@media (min-width: 1081px) and (max-width: 1359px) { .kopf-info { display: none; } }
+@media (max-width: 420px) { .kopf-innen { gap: 12px; } }
