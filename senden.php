@@ -10,7 +10,7 @@
                (z. B. webseite@tw-racer.de), sonst landen die
                Mails im Spam oder werden gar nicht verschickt.
    ========================================================= */
-const EMPFAENGER = 'info@example.de';      // PLATZHALTER
+const EMPFAENGER = 'twracer@tagewerk-familienhilfe.de';
 const ABSENDER   = 'webseite@example.de';  // PLATZHALTER
 
 /* Welche Felder gehören zu welchem Formular (Feldname => Bezeichnung) */
