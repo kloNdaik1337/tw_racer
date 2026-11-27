@@ -271,6 +271,9 @@ p { margin: 0 0 1em; }
   font-family: var(--schrift-titel); font-weight: 900; text-transform: uppercase; text-align: center; opacity: .55;
 }
 
+.logo-platz.mit-logo { background: #fff; opacity: 1; }
+.logo-platz.mit-logo img { width: 100%; max-width: 186px; height: auto; }
+
 /* Spenden-Band */
 .spenden-band { background: var(--gold); color: var(--anthrazit); padding: clamp(56px, 8vw, 110px) 0; }
 .spenden-band .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px; }
