@@ -655,3 +655,14 @@ html { scroll-padding-top: calc(var(--kopf) + 12px); }
   .schwebe-gruppe { gap: 8px; }
   .schwebe-knopf.schwebe-klein { font-size: .72rem; box-shadow: 3px 3px 0 var(--gruen); }
 }
+
+/* Historie: Rechnung links, weitere Unterstützer rechts */
+.historie-unten { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 32px clamp(32px, 6vw, 96px); align-items: start; margin-top: 32px; }
+.historie-unten .rechnung { margin-top: 0; }
+.unterstuetzer { font-size: 1rem; }
+.unterstuetzer-titel { margin: 0 0 6px; font-family: var(--schrift-titel); font-weight: 900; text-transform: uppercase; color: var(--gold); font-size: .95rem; }
+.unterstuetzer ul { list-style: none; padding: 0; margin: 0 0 22px; }
+.unterstuetzer ul:last-child { margin-bottom: 0; }
+.unterstuetzer li { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-bottom: 1px solid rgba(143,166,144,.3); }
+.unterstuetzer li b { font-family: var(--schrift-titel); font-weight: 900; color: var(--creme); white-space: nowrap; }
+@media (max-width: 800px) { .historie-unten { grid-template-columns: 1fr; } }
