@@ -668,3 +668,8 @@ html { scroll-padding-top: calc(var(--kopf) + 12px); }
 @media (max-width: 800px) { .historie-unten { grid-template-columns: 1fr; } }
 .rechnung .empfaenger { border: 0; }
 .rechnung .empfaenger span { font-family: var(--schrift-titel); font-weight: 800; font-size: 1.25rem; line-height: 1.25; color: var(--creme); }
+.rechnung .empfaenger { display: block; padding-top: 14px; }
+.rechnung .empfaenger p { margin: 0 0 6px; font-family: var(--schrift-titel); font-weight: 900; text-transform: uppercase; font-size: .95rem; color: var(--gold); }
+.rechnung .empfaenger ul { list-style: none; margin: 0; padding: 0; }
+.rechnung .empfaenger li { position: relative; padding-left: 1.4em; margin-bottom: 4px; font-family: var(--schrift-titel); font-weight: 800; font-size: 1.25rem; line-height: 1.25; color: var(--creme); }
+.rechnung .empfaenger li::before { content: "→"; position: absolute; left: 0; color: var(--gold); }
