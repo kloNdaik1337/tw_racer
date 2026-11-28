@@ -2,7 +2,7 @@
 /* =========================================================
    TW Racer – Formularversand per E-Mail (für Strato & Co.)
    Wird vom Kontaktformular (kontakt.html) und von der
-   Sponsorbewerbung (spenden.html#bewerbung) aufgerufen.
+   Sponsorbewerbung (sponsoren.html#bewerbung) aufgerufen.
    ---------------------------------------------------------
    HIER ANPASSEN:
    EMPFAENGER: an diese Adresse gehen alle Anfragen.
