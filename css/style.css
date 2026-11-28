@@ -678,3 +678,8 @@ html { scroll-padding-top: calc(var(--kopf) + 12px); }
 .schwebe-gruppe .live-punkt { width: 10px; height: 10px; }
 .schwebe-gruppe .schwebe-knopf.schwebe-klein { font-size: .72rem; }
 @media (max-width: 640px) { .schwebe-gruppe .schwebe-knopf:not(.schwebe-klein) { font-size: .88rem; box-shadow: 4px 4px 0 var(--gruen); } .schwebe-gruppe .schwebe-knopf.schwebe-klein { font-size: .66rem; } }
+/* Sponsoring: großer Knopf nochmal 15 % kleiner */
+.schwebe-gruppe .schwebe-knopf:not(.schwebe-klein) { font-size: .884rem; box-shadow: 5px 5px 0 var(--gruen); }
+.schwebe-gruppe .live-punkt { width: 9px; height: 9px; }
+.schwebe-gruppe .schwebe-knopf.schwebe-klein { font-size: .66rem; }
+@media (max-width: 640px) { .schwebe-gruppe .schwebe-knopf:not(.schwebe-klein) { font-size: .75rem; } .schwebe-gruppe .schwebe-knopf.schwebe-klein { font-size: .62rem; } }
