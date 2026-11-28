@@ -673,3 +673,8 @@ html { scroll-padding-top: calc(var(--kopf) + 12px); }
 .rechnung .empfaenger ul { list-style: none; margin: 0; padding: 0; }
 .rechnung .empfaenger li { position: relative; padding-left: 1.4em; margin-bottom: 4px; font-family: var(--schrift-titel); font-weight: 800; font-size: 1.25rem; line-height: 1.25; color: var(--creme); }
 .rechnung .empfaenger li::before { content: "→"; position: absolute; left: 0; color: var(--gold); }
+/* Sponsoring: großer Knopf 20 % kleiner */
+.schwebe-gruppe .schwebe-knopf:not(.schwebe-klein) { font-size: 1.04rem; gap: 10px; box-shadow: 6px 6px 0 var(--gruen); }
+.schwebe-gruppe .live-punkt { width: 10px; height: 10px; }
+.schwebe-gruppe .schwebe-knopf.schwebe-klein { font-size: .72rem; }
+@media (max-width: 640px) { .schwebe-gruppe .schwebe-knopf:not(.schwebe-klein) { font-size: .88rem; box-shadow: 4px 4px 0 var(--gruen); } .schwebe-gruppe .schwebe-knopf.schwebe-klein { font-size: .66rem; } }
