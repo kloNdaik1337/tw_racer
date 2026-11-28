@@ -683,3 +683,10 @@ html { scroll-padding-top: calc(var(--kopf) + 12px); }
 .schwebe-gruppe .live-punkt { width: 9px; height: 9px; }
 .schwebe-gruppe .schwebe-knopf.schwebe-klein { font-size: .66rem; }
 @media (max-width: 640px) { .schwebe-gruppe .schwebe-knopf:not(.schwebe-klein) { font-size: .75rem; } .schwebe-gruppe .schwebe-knopf.schwebe-klein { font-size: .62rem; } }
+
+/* Alle CTAs so groß wie „Sponsor werden“ (Nutzerwunsch 2026-11-28) */
+.btn { font-size: .884rem; padding: .85em 1.3em; }
+.schwebe-knopf { font-size: .884rem; gap: 10px; box-shadow: 5px 5px 0 var(--gruen); }
+.schwebe-knopf:hover { box-shadow: 6px 6px 0 var(--gruen); }
+.live-punkt { width: 9px; height: 9px; }
+@media (max-width: 640px) { .schwebe-knopf { font-size: .75rem; box-shadow: 4px 4px 0 var(--gruen); } }
