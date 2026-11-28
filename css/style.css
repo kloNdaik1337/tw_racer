@@ -634,3 +634,10 @@ html:not(.shop-offen) [data-korb-leer] { display: none !important; }
 .startseite .kopf { position: sticky; left: auto; right: auto; }
 .startseite .kopf.gescrollt { background: var(--anthrazit); }
 html { scroll-padding-top: calc(var(--kopf) + 12px); }
+
+/* Formular: „Interesse an“ (Racer + ein Paket) */
+.formular .interesse { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
+.formular .interesse legend { font-family: var(--schrift-titel); font-weight: 800; text-transform: uppercase; font-size: .85rem; margin-bottom: 6px; padding: 0; }
+.formular .interesse .check { margin: 0; font-size: .95rem; align-items: center; }
+.formular .interesse input { width: auto; margin: 0; accent-color: var(--gruen); }
+.auswahl-trenner { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); font-weight: 800; }

@@ -8,7 +8,7 @@
   <title>Spenden &amp; Sponsoring – TW Racer</title>
   <meta name="description" content="Spende für die sozialen Projekte von TW Racer.">
   <link rel="icon" href="img/bildmarke.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=20261128h">
+  <link rel="stylesheet" href="css/style.css?v=20261128j">
 </head>
 <body>
 
@@ -242,14 +242,16 @@
             </div>
             <div class="zeile">
               <div>
-                <label for="paket">Interesse an</label>
-                <select id="paket" name="paket">
-                  <option>Noch offen</option>
-                  <option>Bronze: Unterstützer</option>
-                  <option>Silber: Teampartner</option>
-                  <option>Gold: Hauptsponsor</option>
-                  <option>Sachspende / Sonstiges</option>
-                </select>
+                <fieldset class="interesse">
+                  <legend>Interesse an</legend>
+                  <label class="check"><input type="checkbox" name="racer" value="ja"> <span><b>Racer:</b> möchte mitfahren</span></label>
+                  <span class="auswahl-trenner">und / oder</span>
+                  <label class="check"><input type="radio" name="paket" value="Noch offen" checked> Noch offen</label>
+                  <label class="check"><input type="radio" name="paket" value="Bronze: Unterstützer"> Bronze: Unterstützer</label>
+                  <label class="check"><input type="radio" name="paket" value="Silber: Teampartner"> Silber: Teampartner</label>
+                  <label class="check"><input type="radio" name="paket" value="Gold: Hauptsponsor"> Gold: Hauptsponsor</label>
+                  <label class="check"><input type="radio" name="paket" value="Sachspende / Sonstiges"> Sachspende / Sonstiges</label>
+                </fieldset>
               </div>
               <div>
                 <label for="start">Ab wann?</label>

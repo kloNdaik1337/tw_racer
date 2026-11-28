@@ -24,7 +24,7 @@ $FORMULARE = [
     'betreff' => 'Sponsorbewerbung über die Webseite',
     'felder'  => ['firma' => 'Unternehmen', 'webseite' => 'Webseite', 'ansprechperson' => 'Ansprechperson',
                   'funktion' => 'Funktion', 'email' => 'E-Mail', 'telefon' => 'Telefon',
-                  'paket' => 'Interesse an', 'start' => 'Ab wann', 'mappe' => 'Sponsoring-Mappe gewünscht',
+                  'paket' => 'Interesse an', 'racer' => 'Racer: möchte mitfahren', 'start' => 'Ab wann', 'mappe' => 'Sponsoring-Mappe gewünscht',
                   'nachricht' => 'Nachricht'],
     'pflicht' => ['firma', 'ansprechperson', 'email'],
   ],
@@ -55,7 +55,7 @@ if (empty($_POST['einwilligung'])) zurueck('formular-fehler.html');
 $werte = [];
 foreach ($f['felder'] as $feld => $bezeichnung) {
   $wert = trim((string)($_POST[$feld] ?? ''));
-  if ($feld === 'mappe') $wert = $wert !== '' ? 'Ja' : 'Nein';
+  if ($feld === 'mappe' || $feld === 'racer') $wert = $wert !== '' ? 'Ja' : 'Nein';
   $werte[$feld] = mb_substr($wert, 0, 5000);
 }
 foreach ($f['pflicht'] as $feld) {
