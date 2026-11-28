@@ -666,3 +666,5 @@ html { scroll-padding-top: calc(var(--kopf) + 12px); }
 .unterstuetzer li { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-bottom: 1px solid rgba(143,166,144,.3); }
 .unterstuetzer li b { font-family: var(--schrift-titel); font-weight: 900; color: var(--creme); white-space: nowrap; }
 @media (max-width: 800px) { .historie-unten { grid-template-columns: 1fr; } }
+.rechnung .empfaenger { border: 0; }
+.rechnung .empfaenger span { font-family: var(--schrift-titel); font-weight: 800; font-size: 1.25rem; line-height: 1.25; color: var(--creme); }
