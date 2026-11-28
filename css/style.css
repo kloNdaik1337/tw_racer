@@ -620,3 +620,17 @@ html:not(.shop-offen) [data-korb-leer] { display: none !important; }
 @media (min-width: 1081px) and (max-width: 1560px) { .kopf-claim { display: none; } }
 @media (min-width: 1081px) and (max-width: 1359px) { .kopf-info { display: none; } }
 @media (max-width: 420px) { .kopf-innen { gap: 12px; } }
+
+/* ---------- Menü bleibt beim Scrollen stehen ---------- */
+.kopf {
+  position: sticky; top: 0; z-index: 50;
+  margin-bottom: calc(-1 * var(--kopf)); /* liegt weiter über dem Seitenkopf */
+  transition: background .2s, box-shadow .2s;
+}
+.kopf.gescrollt { background: var(--anthrazit); box-shadow: 0 2px 0 rgba(143,166,144,.18); }
+/* Handy: offenes Menü immer dunkel hinterlegt */
+.kopf:has(.menu-schalter:checked) { background: var(--anthrazit); }
+@media (max-width: 1080px) { .nav { max-height: calc(100svh - var(--kopf)); } }
+.startseite .kopf { position: sticky; left: auto; right: auto; }
+.startseite .kopf.gescrollt { background: var(--anthrazit); }
+html { scroll-padding-top: calc(var(--kopf) + 12px); }
