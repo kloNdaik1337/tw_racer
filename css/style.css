@@ -642,3 +642,16 @@ html { scroll-padding-top: calc(var(--kopf) + 12px); }
 .formular .interesse input { width: auto; margin: 0; accent-color: var(--gruen); }
 .auswahl-trenner { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); font-weight: 800; }
 #historie .zitat { margin-bottom: 0; }
+
+/* Sponsoring: Gruppe aus großem und zwei kleinen schwebenden Knöpfen */
+.schwebe-gruppe {
+  position: fixed; right: clamp(16px, 3vw, 32px); top: calc(var(--kopf) + 16px); z-index: 40;
+  display: flex; flex-direction: column; align-items: flex-end; gap: 12px;
+}
+.schwebe-gruppe .schwebe-knopf { position: static; }
+.schwebe-knopf.schwebe-klein { font-size: .8rem; padding: .55em .9em; gap: 8px; box-shadow: 4px 4px 0 var(--gruen); }
+.schwebe-knopf.schwebe-klein:hover { box-shadow: 5px 5px 0 var(--gruen); }
+@media (max-width: 640px) {
+  .schwebe-gruppe { gap: 8px; }
+  .schwebe-knopf.schwebe-klein { font-size: .72rem; box-shadow: 3px 3px 0 var(--gruen); }
+}
