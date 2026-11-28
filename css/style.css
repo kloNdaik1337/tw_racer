@@ -419,9 +419,9 @@ p { margin: 0 0 1em; }
 .zitat figcaption { margin-top: 14px; font-family: var(--schrift-titel); font-weight: 800; text-transform: uppercase; color: var(--salbei); }
 #challenge .abschnitt-kopf .eyebrow { font-size: 1.328rem; }
 /* Challenge auf Creme: der Kasten selbst bleibt dunkel */
-#challenge .challenge { background: var(--anthrazit); color: var(--salbei); border-color: var(--anthrazit); }
-#challenge .zitat blockquote { color: var(--anthrazit); }
-#challenge .zitat figcaption { color: var(--gruen); }
+#challenge .challenge, #historie .challenge { background: var(--anthrazit); color: var(--salbei); border-color: var(--anthrazit); }
+#challenge .zitat blockquote, #historie .zitat blockquote { color: var(--anthrazit); }
+#challenge .zitat figcaption, #historie .zitat figcaption { color: var(--gruen); }
 #challenge .btn-rahmen { color: var(--anthrazit); border-color: var(--anthrazit); }
 #challenge .btn-rahmen:hover { background: var(--anthrazit); color: var(--creme); } /* 2 × 25 % größer als normal */
 
@@ -641,3 +641,4 @@ html { scroll-padding-top: calc(var(--kopf) + 12px); }
 .formular .interesse .check { margin: 0; font-size: .95rem; align-items: center; }
 .formular .interesse input { width: auto; margin: 0; accent-color: var(--gruen); }
 .auswahl-trenner { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--gold); font-weight: 800; }
+#historie .zitat { margin-bottom: 0; }
